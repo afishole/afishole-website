@@ -1,0 +1,150 @@
+# ============================================================
+# Afishole Water Gardens — visual admin (Decap CMS, free)
+# Edit services, text, prices and gallery photos at /admin —
+# no coding. Saving commits to GitHub; Cloudflare Pages then
+# republishes the site automatically (about a minute).
+#
+# WIRED FOR THE LIVE DEPLOYMENT (Dec 15, 2026):
+#   GitHub repo:        afishole/afishole-website
+#   Cloudflare Pages:   afishole-water-gardens
+#                       https://afishole-water-gardens.pages.dev
+#   Login endpoints:    /api/auth + /api/callback on this same
+#                       site (functions/api/auth.js and
+#                       functions/api/callback.js — no separate
+#                       OAuth worker needed).
+# One-time setup still required in Karra's own free accounts
+# (full step-by-step in README.md, "The visual admin"):
+#   1. GitHub OAuth App with callback URL
+#      https://afishole-water-gardens.pages.dev/api/callback
+#   2. Its Client ID / Client Secret set as GITHUB_CLIENT_ID /
+#      GITHUB_CLIENT_SECRET environment variables on the
+#      Cloudflare Pages project (secret encrypted).
+#   3. Protect /admin with Cloudflare Access (free) so only
+#      Karra's email can even reach the login screen.
+# When afishole.com becomes the live domain, update base_url
+# below and the OAuth App's URLs to that domain.
+# There is deliberately NO password or secret stored in this
+# site's code — a password in page code is not security. Real
+# login is GitHub + Cloudflare Access, both in Karra's name.
+# ============================================================
+backend:
+  name: github
+  repo: afishole/afishole-website
+  branch: main
+  base_url: https://afishole-water-gardens.pages.dev
+  auth_endpoint: api/auth
+publish_mode: simple
+media_folder: "assets"
+public_folder: "assets"
+site_url: https://www.afishole.com
+display_url: https://www.afishole.com
+logo_url: https://www.afishole.com/assets/hero-poster.jpg
+
+collections:
+  - name: "website"
+    label: "Website"
+    files:
+      - name: "content"
+        label: "All website content"
+        file: "assets/content.json"
+        format: "json"
+        fields:
+          - label: "Business info"
+            name: "business"
+            widget: "object"
+            fields:
+              - { label: "Business name", name: "name", widget: "string" }
+              - { label: "Phone (shown on site)", name: "phoneDisplay", widget: "string" }
+              - { label: "Phone (tap-to-call, +1 format)", name: "phoneLink", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Hours", name: "hours", widget: "string" }
+              - { label: "Based in", name: "basedIn", widget: "string" }
+              - { label: "Serving", name: "serving", widget: "string" }
+              - { label: "Established", name: "established", widget: "string" }
+              - { label: "Slogan", name: "slogan", widget: "string" }
+              - label: "Turnstile site key (spam protection — from Cloudflare, see README)"
+                name: "turnstileSiteKey"
+                widget: "string"
+                required: false
+                hint: "Leave empty until the free Turnstile widget is created. The matching secret key goes in Cloudflare Pages environment variables, never here."
+          - label: "Headlines & intro text"
+            name: "text"
+            widget: "object"
+            fields:
+              - { label: "Hero small line", name: "heroKicker", widget: "string" }
+              - { label: "Hero headline line 1", name: "heroLine1", widget: "string" }
+              - { label: "Hero headline line 2", name: "heroLine2", widget: "string" }
+              - { label: "Hero headline line 3 (italic)", name: "heroLine3", widget: "string" }
+              - { label: "Hero paragraph", name: "heroSub", widget: "text" }
+              - { label: "Intro heading", name: "introHeading", widget: "string" }
+              - { label: "Intro heading (italic part)", name: "introHeadingEm", widget: "string" }
+              - { label: "Intro paragraph 1", name: "introPara1", widget: "text" }
+              - { label: "Intro paragraph 2", name: "introPara2", widget: "text" }
+              - { label: "Services heading", name: "servicesHeading", widget: "string" }
+              - { label: "Services heading (italic part)", name: "servicesHeadingEm", widget: "string" }
+              - { label: "Gallery heading", name: "workHeading", widget: "string" }
+              - { label: "Gallery heading (italic part)", name: "workHeadingEm", widget: "string" }
+              - { label: "Pricing note", name: "pricingNote", widget: "text" }
+          - label: "Scrolling words under hero"
+            name: "marquee"
+            widget: "list"
+            field: { label: "Word", name: "word", widget: "string" }
+          - label: "Services (big photo cards)"
+            name: "services"
+            widget: "list"
+            summary: "{{title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Card size"
+                name: "layout"
+                widget: "select"
+                options:
+                  - { label: "Wide (top row)", value: "w7" }
+                  - { label: "Narrow (top row)", value: "w5" }
+                  - { label: "Third", value: "w4" }
+                  - { label: "Half", value: "w6" }
+                  - { label: "Full width", value: "w12" }
+              - label: "Photo (finished work only)"
+                name: "photo"
+                widget: "image"
+                hint: "Landscape photos fit best. Keep under ~500 KB if you can (squoosh.app compresses free)."
+              - { label: "Photo description (for Google & screen readers)", name: "alt", widget: "string" }
+              - { label: "Description", name: "text", widget: "text" }
+              - { label: "Price line (leave empty to hide)", name: "price", widget: "string", required: false }
+          - label: "Maintenance plans (flat rates)"
+            name: "maintenance"
+            widget: "list"
+            summary: "{{name}} — {{price}}{{per}}"
+            fields:
+              - { label: "Plan name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string" }
+              - { label: "Per", name: "per", widget: "string", default: "/mo" }
+              - { label: "Highlighted plan?", name: "featured", widget: "boolean", default: false }
+              - { label: "Description", name: "text", widget: "text" }
+          - label: "Service rates list"
+            name: "rates"
+            widget: "list"
+            summary: "{{label}} — {{price}}"
+            fields:
+              - { label: "Service", name: "label", widget: "string" }
+              - { label: "Price", name: "price", widget: "string" }
+          - label: "Service area"
+            name: "serviceArea"
+            widget: "list"
+            field: { label: "Area", name: "area", widget: "string" }
+          - label: "Project gallery (finished work only)"
+            name: "gallery"
+            widget: "list"
+            summary: "{{caption}}"
+            fields:
+              - label: "Photo or video file"
+                name: "photo"
+                widget: "file"
+                hint: "Upload a finished-work photo (JPG) or a short muted MP4 under 25 MB. Drag items to reorder."
+              - { label: "Caption", name: "caption", widget: "string" }
+              - { label: "Photo description (for Google & screen readers)", name: "alt", widget: "string" }
+              - { label: "Is this a video?", name: "video", widget: "boolean", default: false, required: false }
+          - label: "Estimate form service choices"
+            name: "formServices"
+            widget: "list"
+            field: { label: "Choice", name: "choice", widget: "string" }

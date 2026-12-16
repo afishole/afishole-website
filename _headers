@@ -1,0 +1,17 @@
+# Cloudflare Pages response headers.
+# Security basics + sensible caching: photos/video cache hard,
+# content.json stays fresh so admin edits show up right away.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+/assets/*
+  Cache-Control: public, max-age=604800
+/assets/content.json
+  Cache-Control: public, max-age=60, must-revalidate
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+/api/*
+  Cache-Control: no-store

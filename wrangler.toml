@@ -1,0 +1,7 @@
+# Cloudflare Pages project config (used if deploying with Wrangler;
+# dashboard Git-connected deploys read the same settings there).
+# No build step: the folder is served as-is. functions/ is picked
+# up automatically as Pages Functions.
+name = "afishole-water-gardens"
+compatibility_date = "2026-12-15"
+pages_build_output_dir = "."

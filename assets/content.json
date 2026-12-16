@@ -1,0 +1,242 @@
+{
+  "business": {
+    "name": "Afishole Water Gardens LLC",
+    "phoneDisplay": "(575) 800-9911",
+    "phoneLink": "+15758009911",
+    "email": "afishole@gmail.com",
+    "hours": "Daily 12–7",
+    "basedIn": "Las Cruces, New Mexico",
+    "serving": "Southern NM & West Texas",
+    "established": "2018",
+    "slogan": "got fishues",
+    "turnstileSiteKey": ""
+  },
+  "text": {
+    "heroKicker": "Las Cruces, New Mexico · Est. 2018",
+    "heroLine1": "Extraordinary",
+    "heroLine2": "Water Features.",
+    "heroLine3": "Expertly Crafted.",
+    "heroSub": "Koi ponds, waterfalls, fountains and custom water features — designed, built, repaired and maintained by a specialist who does water, and only water.",
+    "introHeading": "A pond is not landscaping.",
+    "introHeadingEm": "living architecture.",
+    "introPara1": "Most yards in the desert are dry, still and silent. A well-built water feature changes the temperature of a space, the sound of an evening, and the way wildlife finds your garden. Getting there takes more than stacking rock around a liner — it takes hydrology, filtration, fish health and an artist's eye, all at once.",
+    "introPara2": "Since 2018, Afishole Water Gardens LLC has designed, built, rebuilt and cared for ponds and water features across Southern New Mexico and West Texas. One specialty, done properly: water that looks effortless because the engineering underneath is anything but.",
+    "servicesHeading": "Everything water.",
+    "servicesHeadingEm": "Nothing else.",
+    "workHeading": "Finished water,",
+    "workHeadingEm": "photographed as built.",
+    "pricingNote": "New maintenance clients start with a full cleaning first. Maintenance keeps a clean pond clean — so we reset the system once, properly, then keep it there on schedule."
+  },
+  "marquee": [
+    "Koi Ponds",
+    "Waterfalls",
+    "Fountains",
+    "Pondless Streams",
+    "Pool-to-Pond Conversions",
+    "Repairs",
+    "Cleanouts",
+    "Aquatic Plants",
+    "Fish",
+    "Maintenance"
+  ],
+  "services": [
+    {
+      "title": "Koi Ponds",
+      "layout": "w7",
+      "photo": "assets/svc-koi.jpg",
+      "alt": "Koi swimming among lily pads in a finished garden pond",
+      "text": "Purpose-built homes for koi — depth, filtration and circulation engineered for fish health first, then finished as the centerpiece of the yard.",
+      "price": "Design consults from $200"
+    },
+    {
+      "title": "Water Features",
+      "layout": "w5",
+      "photo": "assets/svc-water.jpg",
+      "alt": "Multi-tier stone stream and waterfall flowing into a pond",
+      "text": "Waterfalls, streams and pondless features that bring sound and movement to the desert — sized to your space, tuned by ear.",
+      "price": ""
+    },
+    {
+      "title": "Fountains",
+      "layout": "w4",
+      "photo": "assets/svc-fountain.jpg",
+      "alt": "Glazed urn fountain set among natural stone",
+      "text": "Urn, stone and formal fountains, installed and plumbed to run clean and quiet — plus repair of fountains that have stopped performing.",
+      "price": ""
+    },
+    {
+      "title": "Custom Water Features",
+      "layout": "w4",
+      "photo": "assets/svc-custom.jpg",
+      "alt": "Custom curved pond with lush plantings against a warm adobe wall",
+      "text": "One-of-one designs shaped around your architecture, your light and your land. If you can picture it, we can plumb it.",
+      "price": ""
+    },
+    {
+      "title": "Pool-to-Pond Conversions",
+      "layout": "w4",
+      "photo": "assets/svc-pool.jpg",
+      "alt": "Large formal pond with stone waterfall in a spacious backyard",
+      "text": "An unused pool is a pond waiting to happen. We convert chlorine basins into living, planted ecosystems with waterfalls and fish.",
+      "price": ""
+    },
+    {
+      "title": "Repairs & Cleaning",
+      "layout": "w6",
+      "photo": "assets/svc-repair.jpg",
+      "alt": "Clear pond water beneath a stone waterfall, surrounded by green plantings",
+      "text": "Leaks found and fixed, pumps and plumbing rebuilt, green water cleared, full cleanouts done right. Diagnosis first, in writing, before any repair begins.",
+      "price": "Cleanouts from $350 · Repairs from $250"
+    },
+    {
+      "title": "Aquatic Plants & Fish",
+      "layout": "w6",
+      "photo": "assets/svc-plants.jpg",
+      "alt": "White water lily blooming among lily pads",
+      "text": "Water lilies, marginal plants, koi and goldfish selected for desert ponds — the living half of a balanced ecosystem, supplied and placed with care.",
+      "price": ""
+    }
+  ],
+  "maintenance": [
+    {
+      "name": "Monthly",
+      "price": "$150",
+      "per": "/mo",
+      "featured": false,
+      "text": "One scheduled visit a month. Water checks, filter care, plant tidy and a health check on every fish."
+    },
+    {
+      "name": "Biweekly",
+      "price": "$250",
+      "per": "/mo",
+      "featured": true,
+      "text": "Two visits a month — our most popular rhythm for keeping water clear through the warm season."
+    },
+    {
+      "name": "Weekly",
+      "price": "$400",
+      "per": "/mo",
+      "featured": false,
+      "text": "Four visits a month for large ponds, heavy fish loads, or anyone who wants it handled, period."
+    }
+  ],
+  "rates": [
+    {
+      "label": "Diagnostic visit",
+      "price": "$150"
+    },
+    {
+      "label": "Leak diagnosis",
+      "price": "from $200"
+    },
+    {
+      "label": "Design consultation",
+      "price": "from $200"
+    },
+    {
+      "label": "Pond repair",
+      "price": "from $250"
+    },
+    {
+      "label": "Full cleanouts",
+      "price": "from $350"
+    },
+    {
+      "label": "Debris hauling",
+      "price": "from $85/load + disposal"
+    }
+  ],
+  "serviceArea": [
+    "Las Cruces",
+    "Mesilla",
+    "Doña Ana County",
+    "Southern New Mexico",
+    "West Texas"
+  ],
+  "gallery": [
+    {
+      "photo": "assets/g-stream.jpg",
+      "caption": "Stream & Koi Pond",
+      "alt": "Narrow stream pond with koi beneath a small stone waterfall"
+    },
+    {
+      "photo": "assets/g-dusk.jpg",
+      "caption": "Waterfall at Dusk",
+      "alt": "Tiered waterfall flowing into a lily pond at dusk"
+    },
+    {
+      "photo": "assets/pond.mp4",
+      "caption": "Finished Pond, Running",
+      "video": true,
+      "alt": "Video of a finished planted pond with goldfish and a stone waterfall"
+    },
+    {
+      "photo": "assets/g-lily.jpg",
+      "caption": "Water Lily in Bloom",
+      "alt": "Pink water lily blooming among green lily pads"
+    },
+    {
+      "photo": "assets/g-lush.jpg",
+      "caption": "Planted Garden Pond",
+      "alt": "Lush planted pond with clear water and stone edging"
+    },
+    {
+      "photo": "assets/g-koi.jpg",
+      "caption": "Koi, Up Close",
+      "alt": "School of koi gathering at the surface of a pond"
+    },
+    {
+      "photo": "assets/g-grotto.jpg",
+      "caption": "Grotto Waterfall",
+      "alt": "Rock grotto waterfall spilling into a shaded lily pond"
+    },
+    {
+      "photo": "assets/g-kidney.jpg",
+      "caption": "Fountain Pond, Golden Hour",
+      "alt": "Kidney-shaped pond with a fountain in warm evening light"
+    },
+    {
+      "photo": "assets/g-bridge.jpg",
+      "caption": "Bridge Over the Stream",
+      "alt": "Wooden bridge crossing a planted stream with koi below"
+    },
+    {
+      "photo": "assets/g-round.jpg",
+      "caption": "Tiered Waterfall Pond",
+      "alt": "Round stone-edged pond with a tiered waterfall"
+    },
+    {
+      "photo": "assets/g-rock.jpg",
+      "caption": "Rock-Edged Pond",
+      "alt": "Natural rock pond beneath mature shade trees"
+    },
+    {
+      "photo": "assets/g-goldkoi.jpg",
+      "caption": "Gold Koi & Lilies",
+      "alt": "Golden koi swimming past blooming pink water lilies"
+    },
+    {
+      "photo": "assets/g-statue.jpg",
+      "caption": "Still Water, Deep Blue",
+      "alt": "Calm blue pond with tall reeds and a stone statue"
+    },
+    {
+      "photo": "assets/g-koiportrait.jpg",
+      "caption": "One Good Fish",
+      "alt": "Single orange, white and black koi seen from above"
+    }
+  ],
+  "formServices": [
+    "New koi pond",
+    "New water feature / waterfall",
+    "Fountain",
+    "Custom water feature",
+    "Pool-to-pond conversion",
+    "Pond repair",
+    "Leak diagnosis",
+    "Pond cleaning / cleanout",
+    "Maintenance plan",
+    "Aquatic plants / fish",
+    "Something else"
+  ]
+}

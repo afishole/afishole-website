@@ -1,0 +1,6 @@
+[build]
+  publish = "."
+
+# Redirects also live in _redirects (Netlify reads both).
+# Enable Forms in the Netlify dashboard to receive estimate submissions:
+# Site settings -> Forms -> enable form detection, then redeploy.

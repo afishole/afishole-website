@@ -1,0 +1,13 @@
+{
+  "redirects": [
+    { "source": "/services", "destination": "/#services", "permanent": true },
+    { "source": "/portfolio", "destination": "/#work", "permanent": true },
+    { "source": "/contact-8", "destination": "/#contact", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true },
+    { "source": "/book-online", "destination": "/#contact", "permanent": true },
+    { "source": "/bookings", "destination": "/#contact", "permanent": true },
+    { "source": "/booking", "destination": "/#contact", "permanent": true },
+    { "source": "/about", "destination": "/#about", "permanent": true },
+    { "source": "/home", "destination": "/", "permanent": true }
+  ]
+}
