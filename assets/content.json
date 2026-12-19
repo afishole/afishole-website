@@ -224,6 +224,61 @@
       "photo": "assets/g-koiportrait.jpg",
       "caption": "One Good Fish",
       "alt": "Single orange, white and black koi seen from above"
+    },
+    {
+      "photo": "assets/g-koistream.jpg",
+      "caption": "Koi Stream Under the Trees",
+      "alt": "Koi swimming in a shaded stream pond beneath mature trees"
+    },
+    {
+      "photo": "assets/g-pergola.jpg",
+      "caption": "Pergola Pond",
+      "alt": "Stream pond and small waterfall beneath a red pergola, surrounded by plantings"
+    },
+    {
+      "photo": "assets/g-gator.jpg",
+      "caption": "The Resident Gator",
+      "alt": "Stone alligator resting at the edge of a planted pond"
+    },
+    {
+      "photo": "assets/g-clearwater.jpg",
+      "caption": "Clear Water & Lilies",
+      "alt": "Crystal-clear pond with lily pads, koi and a small waterfall"
+    },
+    {
+      "photo": "assets/g-flagstone.jpg",
+      "caption": "Flagstone Falls",
+      "alt": "Flagstone waterfall tiers spilling into a pond, driftwood accent"
+    },
+    {
+      "photo": "assets/g-koisurface.jpg",
+      "caption": "Koi at the Surface",
+      "alt": "Orange and white koi gathering at the surface of a pond"
+    },
+    {
+      "photo": "assets/g-riverrock.jpg",
+      "caption": "River-Rock Koi Pond",
+      "alt": "Koi pond edged in river rock with marginal plantings"
+    },
+    {
+      "photo": "assets/g-lilypads.jpg",
+      "caption": "Lily Pads, Full Cover",
+      "alt": "Pond surface covered in lily pads and lush marginal plants"
+    },
+    {
+      "photo": "assets/g-goldfish.jpg",
+      "caption": "Goldfish From Above",
+      "alt": "Goldfish and lily pads seen from above in a rock-edged pond"
+    },
+    {
+      "photo": "assets/g-rockfalls.jpg",
+      "caption": "Rock Waterfall, Close",
+      "alt": "Close view of a natural rock waterfall flowing into a pond"
+    },
+    {
+      "photo": "assets/g-shadedstream.jpg",
+      "caption": "Shaded Stream",
+      "alt": "Shaded stream pond with a small waterfall among tall plantings"
     }
   ],
   "formServices": [
