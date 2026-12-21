@@ -169,7 +169,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .svc:hover .go{background:var(--aqua);border-color:var(--aqua);color:#0d1f1d;transform:rotate(-38deg)}
 .svc.w7{grid-column:span 7;min-height:440px}.svc.w5{grid-column:span 5;min-height:440px}
 .svc.w4{grid-column:span 4}.svc.w6{grid-column:span 6}.svc.w12{grid-column:span 12;min-height:380px}
-.cleanout{margin-top:18px;display:grid;grid-template-columns:280px 1fr;gap:clamp(28px,5vw,72px);align-items:center;background:var(--charcoal2);border:1px solid rgba(244,239,229,.08);border-radius:4px;padding:clamp(24px,4vw,44px)}
+.cleanout{margin-top:clamp(56px,7vw,88px);display:grid;grid-template-columns:280px 1fr;gap:clamp(28px,5vw,72px);align-items:center;background:var(--charcoal2);border:1px solid rgba(244,239,229,.08);border-radius:4px;padding:clamp(24px,4vw,44px)}
 .cleanout-clip{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:9/16;width:100%;background:#0e1213;justify-self:center}
 .cleanout-clip video{width:100%;height:100%;object-fit:cover}
 .cleanout-clip .vid-tag{position:absolute;top:14px;left:14px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;background:rgba(12,16,17,.55);padding:7px 12px;border-radius:999px;color:#fff}
@@ -451,25 +451,6 @@ footer li a:hover{color:#fff}
       <p class="lede rv d2">From a first sketch to weekly care, every service is pond work — priced plainly, scoped in writing, and finished to a standard worth photographing.</p>
     </div>
     <div class="svc-grid" id="svcGrid"></div>
-    <!-- Cleanout clip: Karra's hyperspeed video of a pond cleanout and
-         rock restack in progress (assets/cleanout-hyperspeed.mp4).
-         Deliberately outside the finished-work gallery; lazy-loaded
-         by the same on-screen video loader, poster-only for reduced
-         motion / Data Saver / slow connections. -->
-    <div class="cleanout rv">
-      <figure class="cleanout-clip">
-        <span class="vid-tag" aria-hidden="true">▶ Hyperspeed</span>
-        <video data-video-src="assets/cleanout-hyperspeed.mp4" poster="assets/cleanout-poster.webp" preload="none" muted loop playsinline aria-label="Karra in a drained pond during a cleanout, restacking rocks at hyperspeed"></video>
-        <figcaption>Cleanout and rock restack, hyperspeed.</figcaption>
-      </figure>
-      <div class="cleanout-copy">
-        <p class="eyebrow on-dark">Repairs &amp; Cleaning · In Progress</p>
-        <h3>This is the part<br><em>nobody photographs.</em></h3>
-        <p>Drained, mucked out, rocks restacked by hand. A full cleanout is not a net and a hose — it's this, then clear water.</p>
-        <span class="price">Cleanouts from $350 · Repairs from $250</span>
-        <a class="btn btn-ghost" href="#contact">Book a cleanout <span class="arr">→</span></a>
-      </div>
-    </div>
     <noscript><p style="margin-top:24px">Koi ponds · Water features · Fountains · Custom water features · Pool-to-pond conversions · Repairs &amp; cleaning · Aquatic plants &amp; fish. Call (575) 800-9911.</p></noscript>
   </div>
 </section>
@@ -512,6 +493,27 @@ footer li a:hover{color:#fff}
       <h2 class="rv d1">Stagnant tank,<br>to <em>running water.</em></h2>
       <p class="rv d2">This stock-tank pond sat still and green, its liner and filter exposed and the waterfall dry. Reworked with flagstone tiers, the falls run back into the pond the way they were meant to.</p>
       <p class="rv d2">Drag the handle to compare. Small pond, same rule as the big ones: get the water moving right, and the whole feature comes back to life.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <!-- Cleanout clip: Karra's hyperspeed video of a pond cleanout and
+         rock restack in progress (assets/cleanout-hyperspeed.mp4).
+         Deliberately outside the finished-work gallery; lazy-loaded
+         by the same on-screen video loader, poster-only for reduced
+         motion / Data Saver / slow connections. -->
+    <div class="cleanout rv">
+      <figure class="cleanout-clip">
+        <span class="vid-tag" aria-hidden="true">▶ Hyperspeed</span>
+        <video data-video-src="assets/cleanout-hyperspeed.mp4" poster="assets/cleanout-poster.webp" preload="none" muted loop playsinline aria-label="Karra in a drained pond during a cleanout, restacking rocks at hyperspeed"></video>
+        <figcaption>Cleanout and rock restack, hyperspeed.</figcaption>
+      </figure>
+      <div class="cleanout-copy">
+        <p class="eyebrow on-dark">Repairs &amp; Cleaning · In Progress</p>
+        <h3>This is the part<br><em>nobody photographs.</em></h3>
+        <p>Drained, mucked out, rocks restacked by hand. A full cleanout is not a net and a hose — it's this, then clear water.</p>
+        <span class="price">Cleanouts from $350 · Repairs from $250</span>
+        <a class="btn btn-ghost" href="#contact">Book a cleanout <span class="arr">→</span></a>
+      </div>
     </div>
   </div>
 </section>
