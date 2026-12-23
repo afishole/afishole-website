@@ -389,6 +389,25 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
       </div>
       <p class="lede" style="margin:26px 0 40px">Tap any photograph to view it full-screen.</p>
     </div>
+  <div class="wrap ba-grid ba-grid-2">
+    <div class="rv d1">
+      <div class="ba">
+        <img src="assets/elprado-before.jpg" alt="Before: stock-tank pond with green still water, exposed liner, loose flex hose and a disconnected filter box" loading="lazy" srcset="assets/elprado-before-480.webp 480w, assets/elprado-before-800.webp 800w, assets/elprado-before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
+        <img class="ba-after" src="assets/elprado-after.jpg" alt="After: the same pond rebuilt, waterfall running over flagstone tiers into clear water, rock and gravel restacked" loading="lazy" srcset="assets/elprado-after-480.webp 480w, assets/elprado-after-800.webp 800w, assets/elprado-after.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
+        <span class="tag b">Before</span><span class="tag a">After</span>
+        <div class="ba-line"></div>
+        <div class="ba-knob" aria-hidden="true">‹›</div>
+        <input type="range" min="0" max="100" value="50" aria-label="Reveal before and after photos of the rebuilt stock-tank pond">
+      </div>
+      <p class="ba-cap">Before: failed flex plumbing, exposed liner, dry falls. After: rigid PVC plumbing, rebuilt waterfall, water running.</p>
+    </div>
+    <div class="ba-copy">
+      <p class="eyebrow on-dark">Stock-Tank Pond</p>
+      <h2 class="rv d1">Stagnant tank,<br>to <em>running water.</em></h2>
+      <p class="rv d2">This stock-tank pond's corrugated flex plumbing had failed, leaving still green water, exposed liner, and a dry waterfall. Every rock and all the gravel came out, the plumbing was replaced in rigid PVC, and the waterfall was rebuilt and sealed.</p>
+      <p class="rv d2">Drag the handle to compare. Small pond, same rule as the big ones: fix the plumbing right, rebuild what's failed, and the whole feature comes back to life.</p>
+    </div>
+  </div>
     <div class="gal" id="gal"></div>
     <div class="gal-foot">
       <p>Want water like this in your yard?</p>
@@ -475,6 +494,7 @@ document.addEventListener("keydown",function(e){
   if(e.key==="ArrowLeft")step(-1);
   if(e.key==="ArrowRight")step(1);
 });
+document.querySelectorAll(".ba").forEach(function(ba){var r=ba.querySelector('input[type="range"]');if(!r)return;function set(v){ba.style.setProperty("--split",v+"%")}r.addEventListener("input",function(){set(r.value)});set(r.value);});
 </script>
 </body>
 </html>
