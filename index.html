@@ -364,7 +364,7 @@ footer li a:hover{color:#fff}
     <ul class="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#work">Our Work</a></li>
+      <li><a href="/gallery">Our Work</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -375,7 +375,7 @@ footer li a:hover{color:#fff}
 <div class="mobile-menu" id="mobileMenu" inert aria-hidden="true">
   <a href="#home">Home <small>01</small></a>
   <a href="#services">Services <small>02</small></a>
-  <a href="#work">Our Work <small>03</small></a>
+  <a href="/gallery">Our Work <small>03</small></a>
   <a href="#about">About <small>04</small></a>
   <a href="#contact">Contact <small>05</small></a>
   <a class="mm-call" href="tel:+15758009911">Call or text (575) 800-9911</a>
@@ -397,7 +397,7 @@ footer li a:hover{color:#fff}
     <p class="hero-sub" id="t-heroSub">Koi ponds, waterfalls, fountains and custom water features — designed, built, repaired and maintained by a specialist who does water, and only water.</p>
     <div class="hero-ctas">
       <a class="btn btn-aqua" href="#contact">Request an Estimate <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="#work">Explore Our Work</a>
+      <a class="btn btn-ghost" href="/gallery">Explore Our Work</a>
     </div>
   </div>
   <div class="hero-bar">
@@ -545,9 +545,9 @@ footer li a:hover{color:#fff}
         <p class="eyebrow on-dark rv">Our Work</p>
         <h2 class="rv d1"><span id="t-workHeading">Finished water,</span><br><em id="t-workHeadingEm">photographed as built.</em></h2>
       </div>
-      <p class="lede rv d2">Real Afishole projects — no stock photography, no renderings. Tap any photograph to view it full-screen.</p>
+      <p class="lede rv d2">Every photograph in our gallery is one Karra personally took, of a project she personally worked on. No stock photography. No AI images. No other company's work.</p>
     </div>
-    <div class="gal" id="gal"></div>
+    <p class="rv"><a class="btn btn-aqua" href="/gallery">View the Gallery <span class="arr">→</span></a></p>
   </div>
 </section>
 
@@ -684,7 +684,7 @@ footer li a:hover{color:#fff}
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#services">Services</a></li>
-          <li><a href="#work">Our Work</a></li>
+          <li><a href="/gallery">Our Work</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -789,7 +789,7 @@ $("rates").innerHTML = (C.rates||[]).map(function(r){
 $("chips").innerHTML = (C.serviceArea||[]).map(function(a){return "<span>"+esc(a)+"</span>";}).join("");
 
 var galItems = C.gallery||[];
-$("gal").innerHTML = galItems.map(function(g,i){
+if($("gal")) $("gal").innerHTML = galItems.map(function(g,i){
   if(g.video){
     return '<figure class="rv" data-i="'+i+'"><span class="vid-tag">▶ Video</span>'
       + '<video data-video-src="'+esc(g.photo)+'" poster="assets/pond-poster.webp" preload="none" muted loop playsinline aria-label="'+esc(g.alt)+'"></video>'
@@ -1062,13 +1062,13 @@ function closeLb(){
   document.body.style.overflow = "";
   if(lastFocus) lastFocus.focus();
 }
-$("gal").addEventListener("click", function(e){
+if($("gal")) $("gal").addEventListener("click", function(e){
   var fig = e.target.closest("figure[data-i]");
   if(!fig) return;
   var i = parseInt(fig.getAttribute("data-i"),10);
   if(!galItems[i].video) openLb(i);
 });
-$("gal").addEventListener("keydown", function(e){
+if($("gal")) $("gal").addEventListener("keydown", function(e){
   if(e.key !== "Enter" && e.key !== " ") return;
   var fig = e.target.closest("figure[data-i]");
   if(!fig) return;
