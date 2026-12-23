@@ -186,7 +186,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .ba-copy h2{margin:18px 0 22px}
 .ba-copy p{color:var(--mut);margin-bottom:16px}
 .ba{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:none;user-select:none;background:#222}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba img,.ba video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .ba .ba-after{clip-path:inset(0 0 0 var(--split,50%))}
 .ba .ba-line{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:var(--ivory);transform:translateX(-1px);box-shadow:0 0 20px rgba(0,0,0,.5);z-index:3}
 .ba .ba-knob{position:absolute;top:50%;left:var(--split,50%);transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--ivory);color:var(--charcoal);display:grid;place-items:center;font-size:17px;font-weight:800;z-index:4;box-shadow:0 10px 30px rgba(0,0,0,.4)}
@@ -466,8 +466,8 @@ footer li a:hover{color:#fff}
     </div>
     <div class="rv d1">
       <div class="ba">
-        <img src="assets/stream-before.jpg" alt="Before: long pond stream buried in river rock, water lost in gravel" loading="lazy" srcset="assets/stream-before-480.webp 480w, assets/stream-before-800.webp 800w, assets/stream-before.webp 720w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
-        <img class="ba-after" src="assets/stream-after.jpg" alt="After: the same stream rebuilt as wide flagstone cascade tiers running down to the koi pond" loading="lazy" srcset="assets/stream-after-480.webp 480w, assets/stream-after-800.webp 800w, assets/stream-after.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
+        <video data-video-src="assets/stream-before.mp4" poster="assets/stream-before.webp" preload="none" muted loop playsinline aria-label="Before: long pond stream buried in river rock, water lost in gravel"></video>
+        <video class="ba-after" data-video-src="assets/stream-after.mp4" poster="assets/stream-after.webp" preload="none" muted loop playsinline aria-label="After: the same stream rebuilt as wide flagstone cascade tiers running down to the koi pond"></video>
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
