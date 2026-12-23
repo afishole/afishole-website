@@ -88,8 +88,8 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .mobile-menu a small{font-family:var(--sans);font-size:12px;letter-spacing:.3em;color:var(--aqua)}
 .mobile-menu .mm-call{margin-top:30px;font-family:var(--sans);font-size:16px;border:0;color:var(--aqua);font-weight:700}
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:var(--ivory);overflow:hidden;background:#0e1213}
-.hero-media{position:absolute;inset:-6% 0;z-index:0}
-.hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-media{position:absolute;inset:0;z-index:0;background:#0e1213}.hero-media::before{content:"";position:absolute;inset:0;background:url(assets/hero-cascade-poster.webp) center/cover;filter:blur(28px) brightness(.55);transform:scale(1.15)}
+.hero-media video,.hero-media img{position:relative;width:100%;height:100%;object-fit:contain;object-position:center 18%}@media(min-aspect-ratio:4/3){.hero-media video{object-fit:cover;object-position:center}}
 .hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,16,17,.68) 0%,rgba(12,16,17,.22) 34%,rgba(12,16,17,.38) 58%,rgba(12,16,17,.92) 100%)}
 #ripples{position:absolute;inset:0;z-index:2;pointer-events:none}
 .hero-in{position:relative;z-index:3;width:100%;max-width:var(--max);margin:0 auto;padding:150px var(--pad) 0}
@@ -383,7 +383,7 @@ footer li a:hover{color:#fff}
 
 <header class="hero" id="home">
   <div class="hero-media" data-parallax="0.16">
-    <video id="heroVideo" muted loop playsinline preload="none" poster="assets/hero-cascade-poster.webp" aria-hidden="true" data-src-desktop="assets/hero-cascade.mp4" data-src-mobile="assets/hero-cascade-mobile.mp4"></video>
+    <video id="heroVideo" muted loop playsinline preload="none" poster="assets/hero-cascade-poster.webp" aria-hidden="true" data-src-desktop="assets/hero-cascade2.mp4" data-src-mobile="assets/hero-cascade2-mobile.mp4"></video>
   </div>
   <div class="hero-shade"></div>
   <canvas id="ripples" aria-hidden="true"></canvas>
@@ -394,7 +394,7 @@ footer li a:hover{color:#fff}
       <span class="line"><span id="t-heroLine2">Water Features.</span></span>
       <span class="line"><span><em id="t-heroLine3">Expertly Crafted.</em></span></span>
     </h1>
-    <p class="hero-sub" id="t-heroSub">Koi ponds, waterfalls, fountains and custom water features — designed, built, repaired and maintained by a specialist who does water, and only water.</p>
+    <p class="hero-sub" id="t-heroSub">Koi ponds, waterfalls, fountains and custom water features — designed, built, repaired and maintained by a specialist.</p>
     <div class="hero-ctas">
       <a class="btn btn-aqua" href="#contact">Request an Estimate <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="/gallery">Explore Our Work</a>
