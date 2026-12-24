@@ -351,6 +351,7 @@ footer li a:hover{color:#fff}
   .intro-img .ba-progress{display:none}
   .marquee-track{animation:none;flex-wrap:wrap;width:auto}
 }
+.ba video[data-sync]{width:200%;max-width:none;object-fit:fill}.ba video[data-sync="left"]{left:0;right:auto}.ba video[data-sync="right"]{left:-100%;right:auto}
 </style>
 <noscript><style>.rv,.rv-img{opacity:1!important;transform:none!important;clip-path:none!important}.rv-img img{transform:none!important}.hero h1 .line>span{transform:none}.hero-sub,.hero-ctas{opacity:1}</style></noscript>
 </head>
@@ -466,8 +467,8 @@ footer li a:hover{color:#fff}
     </div>
     <div class="rv d1">
       <div class="ba">
-        <video data-video-src="assets/stream-before.mp4" poster="assets/stream-before.webp" preload="none" muted loop playsinline aria-label="Before: long pond stream buried in river rock, water lost in gravel"></video>
-        <video class="ba-after" data-video-src="assets/stream-after.mp4" poster="assets/stream-after.webp" preload="none" muted loop playsinline aria-label="After: the same stream rebuilt as wide flagstone cascade tiers running down to the koi pond"></video>
+        <video data-video-src="assets/stream-sync.mp4" data-sync="left" poster="assets/stream-before.webp" preload="none" muted loop playsinline aria-label="Before: long pond stream buried in river rock, water lost in gravel"></video>
+        <video class="ba-after" data-video-src="assets/stream-sync.mp4" data-sync="right" poster="assets/stream-after.webp" preload="none" muted loop playsinline aria-label="After: the same stream rebuilt as wide flagstone cascade tiers running down to the koi pond"></video>
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
