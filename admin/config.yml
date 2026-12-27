@@ -22,14 +22,17 @@
 #   3. Protect /admin with Cloudflare Access (free) so only
 #      Karra's email can even reach the login screen.
 # afishole.com is live (Dec 15, 2026). base_url still points at
-# pages.dev ON PURPOSE: GitHub OAuth Apps allow ONE callback URL,
-# currently https://afishole-water-gardens.pages.dev/api/callback.
-# Flip sequence (do both in the same sitting or admin login breaks):
-#   1. Karra: GitHub OAuth App homepage -> https://afishole.com and
-#      callback -> https://afishole.com/api/callback.
-#   2. Same sitting: base_url below -> https://afishole.com, deploy.
-# Then admin lives at https://afishole.com/admin. Cloudflare Access
-# on /admin* is the remaining hardening step (free, her account).
+# pages.dev until Karra adds the apex callback. GitHub OAuth Apps
+# allow up to 10 callback URLs (since Aug 2026), so the flip is
+# add-first and cannot break login:
+#   1. Karra: GitHub OAuth App -> Add callback URL
+#      https://afishole.com/api/callback (keep the pages.dev one),
+#      homepage -> https://afishole.com, wildcard matching OFF.
+#   2. Then base_url below -> https://afishole.com, deploy, test
+#      login at https://afishole.com/admin, then remove the
+#      pages.dev callback.
+# Cloudflare Access on /admin* is the remaining hardening step
+# (free, her account; allow afishole@gmail.com only).
 # There is deliberately NO password or secret stored in this
 # site's code — a password in page code is not security. Real
 # login is GitHub + Cloudflare Access, both in Karra's name.
