@@ -4,15 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<link rel="icon" href="data:,">
-<title>Our Work — Real Pond Projects | Afishole Water Gardens LLC, Las Cruces, NM</title>
-<meta name="description" content="Every photograph in this gallery was personally taken by Karra of Afishole Water Gardens LLC, of pond and water-feature projects she personally worked on in Las Cruces and Southern New Mexico. No stock photos. No AI images.">
-<link rel="canonical" href="https://www.afishole.com/gallery">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#14181a">
+<title>Our Work: Real Pond Projects in Las Cruces, NM | Afishole</title>
+<meta name="description" content="Every photo personally taken by Karra of Afishole Water Gardens, of pond projects she personally worked on in Las Cruces, NM. No stock. No AI.">
+<link rel="canonical" href="https://afishole.com/gallery">
 <meta property="og:title" content="Our Work — Afishole Water Gardens LLC">
 <meta property="og:description" content="Every photo personally taken by Karra, of projects she personally worked on. No stock. No AI.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.afishole.com/gallery">
-<meta property="og:image" content="https://www.afishole.com/assets/hero-poster.jpg">
+<meta property="og:url" content="https://afishole.com/gallery">
+<meta property="og:site_name" content="Afishole Water Gardens LLC">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://afishole.com/assets/og-gallery.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tiered waterfall flowing into a lily pond at dusk">
+<meta name="twitter:image" content="https://afishole.com/assets/og-gallery.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://afishole.com/"},{"@type":"ListItem","position":2,"name":"Our Work","item":"https://afishole.com/gallery"}]},{"@type":"CollectionPage","name":"Our Work — Afishole Water Gardens LLC","url":"https://afishole.com/gallery","about":{"@id":"https://afishole.com/#business"}}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -25,15 +37,17 @@
   --pad:clamp(20px,5vw,72px); --max:1360px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:var(--sans);background:var(--charcoal);color:var(--ink);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-::selection{background:var(--aqua);color:#fff}
+::selection{background:var(--aqua);color:#0d1f1d}
 :focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--aqua);color:#0d1f1d;font-weight:800;padding:14px 22px;border-radius:0 0 6px 0}
+.skip:focus{left:0}
 .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 section{position:relative}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--aqua-dk);display:flex;align-items:center;gap:14px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:#2f6a63;display:flex;align-items:center;gap:14px}
 .eyebrow::before{content:"";width:38px;height:1px;background:currentColor;opacity:.6}
 .eyebrow.on-dark{color:var(--aqua)}
 h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:.01em}
@@ -172,7 +186,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 @media(max-width:1020px){.ba-grid-2 .ba-copy{order:-1}}
 .ba-copy h2{margin:18px 0 22px}
 .ba-copy p{color:var(--mut);margin-bottom:16px}
-.ba{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:none;user-select:none;background:#222}
+.ba{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:pan-y;user-select:none;background:#222}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .ba .ba-after{clip-path:inset(0 0 0 var(--split,50%))}
 .ba .ba-line{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:var(--ivory);transform:translateX(-1px);box-shadow:0 0 20px rgba(0,0,0,.5);z-index:3}
@@ -194,7 +208,6 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .principle h3{font-family:var(--serif);font-size:27px;font-weight:600;margin-bottom:5px}
 .principle p{color:var(--mut);font-size:15.5px;max-width:56ch}
 .magazine{margin-top:44px;font-family:var(--serif);font-style:italic;font-size:clamp(25px,2.8vw,34px);line-height:1.3;color:var(--moss-dk);max-width:24ch}
-.magazine::before{content:"\201C";color:var(--aqua-dk)}
 .meet{max-width:820px;margin:clamp(48px,6vw,72px) auto 0;display:grid;grid-template-columns:160px 1fr;gap:clamp(20px,3vw,36px);align-items:center;background:#fbf8f1;border:1px solid var(--stone-lt);border-radius:4px;padding:clamp(18px,2.5vw,28px)}
 .meet-img{border-radius:4px;overflow:hidden;aspect-ratio:4/5;background:#222}
 .meet-img img{width:100%;height:100%;object-fit:cover}
@@ -210,6 +223,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .gal figure:hover img{transform:scale(1.05)}
 .gal figcaption{position:absolute;inset:auto 0 0 0;padding:44px 20px 16px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;background:linear-gradient(transparent,rgba(12,16,17,.82));opacity:0;transform:translateY(8px);transition:.45s;pointer-events:none}
 .gal figure:hover figcaption,.gal figure:focus-visible figcaption{opacity:1;transform:none}
+@media(hover:none){.gal figcaption{opacity:1;transform:none}}
 .gal .vid-tag{position:absolute;top:14px;left:14px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;background:rgba(12,16,17,.72);padding:7px 12px;border-radius:999px;color:#fff}
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(10,13,14,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:70px 20px 90px}
 .lightbox.open{display:flex}
@@ -340,7 +354,10 @@ footer li a:hover{color:#fff}
 }
 
 nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
+.gallery{padding-top:0}
 .gal-head{padding:170px 0 10px}
+.gal-head h1{font-size:clamp(38px,5.4vw,68px);margin-top:18px}
+.gal-head h1 em{font-style:italic;color:var(--aqua)}
 .gal-pledge{margin:34px 0 8px;border:1px solid rgba(95,168,160,.45);border-radius:6px;padding:26px 28px;background:rgba(95,168,160,.08);max-width:900px}
 .gal-pledge p{font-size:clamp(17px,2vw,21px);line-height:1.6;color:var(--ivory)}
 .gal-pledge strong{color:#a8d5cd}
@@ -352,6 +369,7 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
 </style>
 </head>
 <body>
+<a class="skip" href="#work">Skip to the gallery</a>
 <nav id="nav" aria-label="Main navigation">
   <div class="nav-in">
     <a class="brand" href="/" aria-label="Afishole Water Gardens LLC — home">
@@ -378,18 +396,18 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
   <a class="mm-call" href="tel:+15758009911">Call or text (575) 800-9911</a>
 </div>
 
+<main>
 <section class="gallery dark" id="work">
   <div class="wrap">
     <div class="gal-head">
       <p class="eyebrow on-dark">Our Work</p>
-      <h2>Finished water,<br><em>photographed as built.</em></h2>
+      <h1>Finished water,<br><em>photographed as built.</em></h1>
       <div class="gal-pledge">
         <p><strong>Every single image on this page is a photograph I personally took, of a project I personally worked on.</strong> No stock photography. No AI images. No other company's work. When you hire Afishole Water Gardens, the hands in these ponds are the hands that show up at yours.</p>
         <p class="sign">— Karra, owner &amp; operator</p>
       </div>
-      <p class="lede" style="margin:26px 0 40px">Tap any photograph to view it full-screen.</p>
     </div>
-  <div class="wrap ba-grid ba-grid-2">
+  <div class="ba-grid ba-grid-2" style="margin-bottom:clamp(48px,7vw,80px)">
     <div class="rv d1">
       <div class="ba">
         <img src="assets/elprado-before.jpg" alt="Before: stock-tank pond with green still water, exposed liner, loose flex hose and a disconnected filter box" loading="lazy" srcset="assets/elprado-before-480.webp 480w, assets/elprado-before-800.webp 800w, assets/elprado-before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
@@ -399,16 +417,17 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
         <div class="ba-knob" aria-hidden="true">‹›</div>
         <input type="range" min="0" max="100" value="50" aria-label="Reveal before and after photos of the rebuilt stock-tank pond">
       </div>
-      <p class="ba-cap">Before: failed flex plumbing, exposed liner, dry falls. After: rigid PVC plumbing, rebuilt waterfall, water running.</p>
     </div>
     <div class="ba-copy">
       <p class="eyebrow on-dark">Stock-Tank Pond</p>
       <h2 class="rv d1">Stagnant tank,<br>to <em>running water.</em></h2>
       <p class="rv d2">This stock-tank pond's corrugated flex plumbing had failed, leaving still green water, exposed liner, and a dry waterfall. Every rock and all the gravel came out, the plumbing was replaced in rigid PVC, and the waterfall was rebuilt and sealed.</p>
-      <p class="rv d2">Drag the handle to compare. Small pond, same rule as the big ones: fix the plumbing right, rebuild what's failed, and the whole feature comes back to life.</p>
+      <p class="rv d2">Small pond, same rule as the big ones: fix the plumbing right, rebuild what's failed, and the whole feature comes back to life.</p>
     </div>
   </div>
-    <div class="gal" id="gal"></div>
+    <p class="lede" style="margin:0 0 28px">Tap a photo to view it full-screen.</p>
+    <div class="gal" id="gal"><figure data-i="0" tabindex="0" role="button" aria-label="View photo: Stream &amp; Koi Pond"><img src="assets/g-stream.jpg" srcset="assets/g-stream-480.webp 480w, assets/g-stream-800.webp 800w, assets/g-stream.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="1200" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Narrow stream pond with koi beneath a small stone waterfall" loading="lazy"><figcaption>Stream &amp; Koi Pond</figcaption></figure><figure data-i="1" tabindex="0" role="button" aria-label="View photo: Waterfall at Dusk"><img src="assets/g-dusk.jpg" srcset="assets/g-dusk-480.webp 480w, assets/g-dusk-800.webp 800w, assets/g-dusk.webp 1138w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1138" height="640" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Tiered waterfall flowing into a lily pond at dusk" loading="lazy"><figcaption>Waterfall at Dusk</figcaption></figure><figure data-i="2"><span class="vid-tag">▶ Video</span><video data-video-src="assets/pond.mp4" poster="assets/pond-poster.webp" preload="none" muted loop playsinline aria-label="Video of a finished planted pond with goldfish and a stone waterfall"></video><figcaption>Finished Pond, Running</figcaption></figure><figure data-i="3" tabindex="0" role="button" aria-label="View photo: Water Lily in Bloom"><img src="assets/g-lily.jpg" srcset="assets/g-lily-480.webp 480w, assets/g-lily-800.webp 800w, assets/g-lily.webp 749w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="749" height="1000" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Pink water lily blooming among green lily pads" loading="lazy"><figcaption>Water Lily in Bloom</figcaption></figure><figure data-i="4" tabindex="0" role="button" aria-label="View photo: Planted Garden Pond"><img src="assets/g-lush.jpg" srcset="assets/g-lush-480.webp 480w, assets/g-lush-800.webp 800w, assets/g-lush.webp 1400w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1400" height="632" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Lush planted pond with clear water and stone edging" loading="lazy"><figcaption>Planted Garden Pond</figcaption></figure><figure data-i="5" tabindex="0" role="button" aria-label="View photo: Koi, Up Close"><img src="assets/g-koi.jpg" srcset="assets/g-koi-480.webp 480w, assets/g-koi-800.webp 800w, assets/g-koi.webp 1400w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1400" height="788" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="School of koi gathering at the surface of a pond" loading="lazy"><figcaption>Koi, Up Close</figcaption></figure><figure data-i="6" tabindex="0" role="button" aria-label="View photo: Grotto Waterfall"><img src="assets/g-grotto.jpg" srcset="assets/g-grotto-480.webp 480w, assets/g-grotto-800.webp 800w, assets/g-grotto.webp 1000w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1000" height="750" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Rock grotto waterfall spilling into a shaded lily pond" loading="lazy"><figcaption>Grotto Waterfall</figcaption></figure><figure data-i="7" tabindex="0" role="button" aria-label="View photo: Fountain Pond, Golden Hour"><img src="assets/g-kidney.jpg" srcset="assets/g-kidney-480.webp 480w, assets/g-kidney-800.webp 800w, assets/g-kidney.webp 960w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="960" height="540" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Kidney-shaped pond with a fountain in warm evening light" loading="lazy"><figcaption>Fountain Pond, Golden Hour</figcaption></figure><figure data-i="8" tabindex="0" role="button" aria-label="View photo: Bridge Over the Stream"><img src="assets/g-bridge.jpg" srcset="assets/g-bridge-480.webp 480w, assets/g-bridge-800.webp 800w, assets/g-bridge.webp 900w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="900" height="1200" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Wooden bridge crossing a planted stream with koi below" loading="lazy"><figcaption>Bridge Over the Stream</figcaption></figure><figure data-i="9" tabindex="0" role="button" aria-label="View photo: Tiered Waterfall Pond"><img src="assets/g-round.jpg" srcset="assets/g-round-480.webp 480w, assets/g-round-800.webp 800w, assets/g-round.webp 848w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="848" height="600" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Round stone-edged pond with a tiered waterfall" loading="lazy"><figcaption>Tiered Waterfall Pond</figcaption></figure><figure data-i="10" tabindex="0" role="button" aria-label="View photo: Rock-Edged Pond"><img src="assets/g-rock.jpg" srcset="assets/g-rock-480.webp 480w, assets/g-rock-800.webp 800w, assets/g-rock.webp 1000w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1000" height="750" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Natural rock pond beneath mature shade trees" loading="lazy"><figcaption>Rock-Edged Pond</figcaption></figure><figure data-i="11" tabindex="0" role="button" aria-label="View photo: Gold Koi &amp; Lilies"><img src="assets/g-goldkoi.jpg" srcset="assets/g-goldkoi-480.webp 480w, assets/g-goldkoi-800.webp 800w, assets/g-goldkoi.webp 1080w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1080" height="810" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Golden koi swimming past blooming pink water lilies" loading="lazy"><figcaption>Gold Koi &amp; Lilies</figcaption></figure><figure data-i="12" tabindex="0" role="button" aria-label="View photo: Still Water, Deep Blue"><img src="assets/g-statue.jpg" srcset="assets/g-statue-480.webp 480w, assets/g-statue-800.webp 800w, assets/g-statue.webp 800w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="800" height="600" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Calm blue pond with tall reeds and a stone statue" loading="lazy"><figcaption>Still Water, Deep Blue</figcaption></figure><figure data-i="13" tabindex="0" role="button" aria-label="View photo: One Good Fish"><img src="assets/g-koiportrait.jpg" srcset="assets/g-koiportrait-480.webp 480w, assets/g-koiportrait-800.webp 800w, assets/g-koiportrait.webp 750w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="750" height="1000" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Single orange, white and black koi seen from above" loading="lazy"><figcaption>One Good Fish</figcaption></figure><figure data-i="14" tabindex="0" role="button" aria-label="View photo: Koi Stream Under the Trees"><img src="assets/g-koistream.jpg" srcset="assets/g-koistream-480.webp 480w, assets/g-koistream-800.webp 800w, assets/g-koistream.webp 1000w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1000" height="1333" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Koi swimming in a shaded stream pond beneath mature trees" loading="lazy"><figcaption>Koi Stream Under the Trees</figcaption></figure><figure data-i="15" tabindex="0" role="button" aria-label="View photo: Pergola Pond"><img src="assets/g-pergola.jpg" srcset="assets/g-pergola-480.webp 480w, assets/g-pergola-800.webp 800w, assets/g-pergola.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="900" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Stream pond and small waterfall beneath a red pergola, surrounded by plantings" loading="lazy"><figcaption>Pergola Pond</figcaption></figure><figure data-i="16" tabindex="0" role="button" aria-label="View photo: The Resident Gator"><img src="assets/g-gator.jpg" srcset="assets/g-gator-480.webp 480w, assets/g-gator-800.webp 800w, assets/g-gator.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="1200" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Stone alligator resting at the edge of a planted pond" loading="lazy"><figcaption>The Resident Gator</figcaption></figure><figure data-i="17" tabindex="0" role="button" aria-label="View photo: Clear Water &amp; Lilies"><img src="assets/g-clearwater.jpg" srcset="assets/g-clearwater-480.webp 480w, assets/g-clearwater-800.webp 800w, assets/g-clearwater.webp 720w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="720" height="720" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Crystal-clear pond with lily pads, koi and a small waterfall" loading="lazy"><figcaption>Clear Water &amp; Lilies</figcaption></figure><figure data-i="18" tabindex="0" role="button" aria-label="View photo: Flagstone Falls"><img src="assets/g-flagstone.jpg" srcset="assets/g-flagstone-480.webp 480w, assets/g-flagstone-800.webp 800w, assets/g-flagstone.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="676" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Flagstone waterfall tiers spilling into a pond, driftwood accent" loading="lazy"><figcaption>Flagstone Falls</figcaption></figure><figure data-i="19" tabindex="0" role="button" aria-label="View photo: Koi at the Surface"><img src="assets/g-koisurface.jpg" srcset="assets/g-koisurface-480.webp 480w, assets/g-koisurface-800.webp 800w, assets/g-koisurface.webp 1000w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1000" height="1333" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Orange and white koi gathering at the surface of a pond" loading="lazy"><figcaption>Koi at the Surface</figcaption></figure><figure data-i="20" tabindex="0" role="button" aria-label="View photo: River-Rock Koi Pond"><img src="assets/g-riverrock.jpg" srcset="assets/g-riverrock-480.webp 480w, assets/g-riverrock-800.webp 800w, assets/g-riverrock.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="675" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Koi pond edged in river rock with marginal plantings" loading="lazy"><figcaption>River-Rock Koi Pond</figcaption></figure><figure data-i="21" tabindex="0" role="button" aria-label="View photo: Lily Pads, Full Cover"><img src="assets/g-lilypads.jpg" srcset="assets/g-lilypads-480.webp 480w, assets/g-lilypads-800.webp 800w, assets/g-lilypads.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="900" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Pond surface covered in lily pads and lush marginal plants" loading="lazy"><figcaption>Lily Pads, Full Cover</figcaption></figure><figure data-i="22" tabindex="0" role="button" aria-label="View photo: Goldfish From Above"><img src="assets/g-goldfish.jpg" srcset="assets/g-goldfish-480.webp 480w, assets/g-goldfish-800.webp 800w, assets/g-goldfish.webp 1200w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1200" height="901" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Goldfish and lily pads seen from above in a rock-edged pond" loading="lazy"><figcaption>Goldfish From Above</figcaption></figure><figure data-i="23" tabindex="0" role="button" aria-label="View photo: Rock Waterfall, Close"><img src="assets/g-rockfalls.jpg" srcset="assets/g-rockfalls-480.webp 480w, assets/g-rockfalls-800.webp 800w, assets/g-rockfalls.webp 720w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="720" height="720" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Close view of a natural rock waterfall flowing into a pond" loading="lazy"><figcaption>Rock Waterfall, Close</figcaption></figure><figure data-i="24" tabindex="0" role="button" aria-label="View photo: Shaded Stream"><img src="assets/g-shadedstream.jpg" srcset="assets/g-shadedstream-480.webp 480w, assets/g-shadedstream-800.webp 800w, assets/g-shadedstream.webp 1000w" sizes="(max-width:560px) 100vw, (max-width:1020px) 50vw, 33vw" width="1000" height="1333" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)" alt="Shaded stream pond with a small waterfall among tall plantings" loading="lazy"><figcaption>Shaded Stream</figcaption></figure></div>
+    <noscript><p style="color:#b9beb4;margin:24px 0">The photo gallery needs JavaScript. Call or text (575) 800-9911 and Karra will send photos of finished work.</p></noscript>
     <div class="gal-foot">
       <p>Want water like this in your yard?</p>
       <a class="btn btn-aqua" href="/#contact">Request an Estimate <span class="arr">→</span></a>
@@ -416,7 +435,51 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
     </div>
   </div>
 </section>
-
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><div class="b1">Afishole <span>Water Gardens</span></div><div class="b2">LLC · Las Cruces, NM</div></a>
+        <p>Extraordinary water features, expertly crafted. Pond design, construction, repair, cleaning, and maintenance since 2018.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#services">Services</a></li>
+          <li><a href="/gallery">Our Work</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li><a href="/#services">Koi Ponds</a></li><li><a href="/#services">Water Features</a></li><li><a href="/#services">Fountains</a></li><li><a href="/#services">Custom Water Features</a></li><li><a href="/#services">Pool-to-Pond Conversions</a></li><li><a href="/#services">Repairs &amp; Cleaning</a></li><li><a href="/#services">Aquatic Plants &amp; Fish</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15758009911">(575) 800-9911</a></li>
+          <li><a href="mailto:afishole@gmail.com">afishole@gmail.com</a></li>
+          <li>Daily 12–7</li>
+          <li>Las Cruces, NM</li>
+          <li>Serving Southern NM &amp; West Texas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year"></span> Afishole Water Gardens LLC</span>
+      <span>got fishues</span>
+      <span>Pond construction · Pond repair · Pond cleaning · Custom water features</span>
+    </div>
+  </div>
+</footer>
+<div class="callbar">
+  <a href="tel:+15758009911">Call (575) 800-9911</a>
+  <a href="/#contact">Request an Estimate</a>
+</div>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
   <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
@@ -435,9 +498,12 @@ burger.addEventListener("click",function(){
   document.body.style.overflow=open?"hidden":"";
 });
 function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+var DIMS={"assets/svc-koi.jpg":[1200,676],"assets/svc-water.jpg":[1000,750],"assets/svc-fountain.jpg":[1200,1200],"assets/svc-custom.jpg":[1200,901],"assets/svc-pool.jpg":[1000,750],"assets/svc-repair.jpg":[1400,630],"assets/svc-plants.jpg":[1024,768],"assets/g-stream.jpg":[1200,1200],"assets/g-dusk.jpg":[1138,640],"assets/g-lily.jpg":[749,1000],"assets/g-lush.jpg":[1400,632],"assets/g-koi.jpg":[1400,788],"assets/g-grotto.jpg":[1000,750],"assets/g-kidney.jpg":[960,540],"assets/g-bridge.jpg":[900,1200],"assets/g-round.jpg":[848,600],"assets/g-rock.jpg":[1000,750],"assets/g-goldkoi.jpg":[1080,810],"assets/g-statue.jpg":[800,600],"assets/g-koiportrait.jpg":[750,1000],"assets/g-koistream.jpg":[1000,1333],"assets/g-pergola.jpg":[1200,900],"assets/g-gator.jpg":[1200,1200],"assets/g-clearwater.jpg":[720,720],"assets/g-flagstone.jpg":[1200,676],"assets/g-koisurface.jpg":[1000,1333],"assets/g-riverrock.jpg":[1200,675],"assets/g-lilypads.jpg":[1200,900],"assets/g-goldfish.jpg":[1200,901],"assets/g-rockfalls.jpg":[720,720],"assets/g-shadedstream.jpg":[1000,1333]};
+window.__imgFallback=function(img){img.onerror=null;img.removeAttribute("srcset");img.removeAttribute("sizes");if(img.dataset.orig)img.src=img.dataset.orig;};
 function imgAttrs(photo,sizes){
   var base=photo.replace(/\.(jpe?g|png)$/i,"");
-  return ' src="'+esc(base)+'.webp" srcset="'+esc(base)+'-480.webp 480w, '+esc(base)+'-800.webp 800w, '+esc(base)+'.webp 1400w" sizes="'+sizes+'"';
+  var d=DIMS[photo];
+  return ' src="'+esc(photo)+'" data-orig="'+esc(photo)+'" srcset="'+esc(base)+'-480.webp 480w, '+esc(base)+'-800.webp 800w, '+esc(base)+'.webp '+(d?d[0]:1400)+'w" sizes="'+sizes+'"'+(d?' width="'+d[0]+'" height="'+d[1]+'"':'')+' decoding="async" onerror="window.__imgFallback(this)"';
 }
 var items=[];
 fetch("assets/content.json").then(function(r){return r.json()}).then(function(C){
@@ -456,26 +522,34 @@ fetch("assets/content.json").then(function(r){return r.json()}).then(function(C)
     f.addEventListener("click",function(){openLb(+f.dataset.i)});
     f.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();openLb(+f.dataset.i)}});
   });
-  var io=new IntersectionObserver(function(es){es.forEach(function(en){
-    var v=en.target;
-    if(en.isIntersecting){if(!v.src&&v.dataset.videoSrc)v.src=v.dataset.videoSrc;v.play&&v.play().catch(function(){})}
-    else if(v.pause)v.pause();
-  })},{threshold:.35});
-  document.querySelectorAll("#gal video").forEach(function(v){io.observe(v)});
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var conn=navigator.connection||{};
+  var slowNet=conn.saveData||/(^|-)2g$/.test(conn.effectiveType||"");
+  if(!reduced&&!slowNet){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){
+      var v=en.target;
+      if(en.isIntersecting){if(!v.src&&v.dataset.videoSrc)v.src=v.dataset.videoSrc;v.play&&v.play().catch(function(){})}
+      else if(v.pause)v.pause();
+    })},{threshold:.35});
+    document.querySelectorAll("#gal video").forEach(function(v){io.observe(v)});
+  }
 });
 var lb=document.getElementById("lightbox"),cur=0;
+var lastFocus=null;
 function openLb(i){
   var photos=items.filter(function(g){return !g.video});
   var g=items[i]; if(!g||g.video)return;
+  lastFocus=document.activeElement;
   cur=photos.indexOf(g); showLb(photos);
   lb.classList.add("open"); document.body.style.overflow="hidden";
+  document.getElementById("lbClose").focus();
 }
 function showLb(photos){
   photos=photos||items.filter(function(g){return !g.video});
   var g=photos[cur]; if(!g)return;
   var base=g.photo.replace(/\.(jpe?g|png)$/i,"");
   var img=document.getElementById("lbImg");
-  img.src=base+".webp"; img.alt=g.alt||"";
+  img.src=g.photo; img.alt=g.alt||"";
   document.getElementById("lbCap").textContent=g.caption||"";
   document.getElementById("lbCount").textContent=(cur+1)+" / "+photos.length;
 }
@@ -483,7 +557,7 @@ function step(d){
   var photos=items.filter(function(g){return !g.video});
   cur=(cur+d+photos.length)%photos.length; showLb(photos);
 }
-function closeLb(){lb.classList.remove("open");document.body.style.overflow=""}
+function closeLb(){lb.classList.remove("open");document.body.style.overflow="";if(lastFocus)lastFocus.focus();}
 document.getElementById("lbClose").addEventListener("click",closeLb);
 document.getElementById("lbPrev").addEventListener("click",function(){step(-1)});
 document.getElementById("lbNext").addEventListener("click",function(){step(1)});

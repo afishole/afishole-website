@@ -1,11 +1,15 @@
-# Preserve old Wix URLs -> new site sections (301 permanent)
-# Cloudflare Pages & Netlify both read this file automatically.
+# Old Wix URLs -> new site (Cloudflare Pages, 301 permanent)
 /services        /#services   301
-/portfolio       /#work       301
+/services/*      /#services   301
+/portfolio       /gallery     301
+/portfolio/*     /gallery     301
 /contact-8       /#contact    301
 /contact         /#contact    301
 /book-online     /#contact    301
+/book-online/*   /#contact    301
 /bookings        /#contact    301
 /booking         /#contact    301
 /about           /#about      301
 /home            /            301
+/post/*          /            301
+/blog/*          /            301

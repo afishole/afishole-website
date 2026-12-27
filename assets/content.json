@@ -16,16 +16,16 @@
     "heroLine1": "Extraordinary",
     "heroLine2": "Water Features.",
     "heroLine3": "Expertly Crafted.",
-    "heroSub": "Koi ponds, waterfalls, fountains and custom water features — designed, built, repaired and maintained by a specialist who does water, and only water.",
+    "heroSub": "Koi ponds, waterfalls, fountains, and custom water features — designed, built, repaired, and maintained by a specialist.",
     "introHeading": "A pond is not landscaping.",
     "introHeadingEm": "living architecture.",
-    "introPara1": "Most yards in the desert are dry, still and silent. A well-built water feature changes the temperature of a space, the sound of an evening, and the way wildlife finds your garden. Getting there takes more than stacking rock around a liner — it takes hydrology, filtration, fish health and an artist's eye, all at once.",
-    "introPara2": "Since 2018, Afishole Water Gardens LLC has designed, built, rebuilt and cared for ponds and water features across Southern New Mexico and West Texas. One specialty, done properly: water that looks effortless because the engineering underneath is anything but.",
+    "introPara1": "Most yards in the desert are dry, still, and silent. Running water changes the sound of an evening and brings wildlife into the garden. Getting there takes more than stacking rock around a liner — it takes plumbing, filtration, and fish health, done right the first time.",
+    "introPara2": "Since 2018, Afishole Water Gardens LLC has designed, built, rebuilt, and cared for ponds and water features across Southern New Mexico and West Texas. One specialty, done properly: water that looks effortless because the engineering underneath is anything but.",
     "servicesHeading": "Everything water.",
     "servicesHeadingEm": "Nothing else.",
     "workHeading": "Finished water,",
     "workHeadingEm": "photographed as built.",
-    "pricingNote": "New maintenance clients start with a full cleaning first. Maintenance keeps a clean pond clean — so we reset the system once, properly, then keep it there on schedule."
+    "pricingNote": "New maintenance clients start with a full cleanout first. Maintenance keeps a clean pond clean — so we reset the system once, properly, then keep it there on schedule."
   },
   "marquee": [
     "Koi Ponds",
@@ -46,7 +46,7 @@
       "photo": "assets/svc-koi.jpg",
       "alt": "Koi swimming among lily pads in a finished garden pond",
       "text": "Purpose-built homes for koi — depth, filtration and circulation engineered for fish health first, then finished as the centerpiece of the yard.",
-      "price": "Design consults from $200"
+      "price": "Design consultation from $200"
     },
     {
       "title": "Water Features",
@@ -69,7 +69,7 @@
       "layout": "w4",
       "photo": "assets/svc-custom.jpg",
       "alt": "Custom curved pond with lush plantings against a warm adobe wall",
-      "text": "One-of-one designs shaped around your architecture, your light and your land. If you can picture it, we can plumb it.",
+      "text": "One-of-one designs shaped around your architecture, your light, and your land.",
       "price": ""
     },
     {
@@ -103,14 +103,14 @@
       "price": "$150",
       "per": "/mo",
       "featured": false,
-      "text": "One scheduled visit a month. Water checks, filter care, plant tidy and a health check on every fish."
+      "text": "One scheduled visit a month. Water and filter checks, plant tidy, fish observed for signs of trouble."
     },
     {
       "name": "Biweekly",
       "price": "$250",
       "per": "/mo",
       "featured": true,
-      "text": "Two visits a month — our most popular rhythm for keeping water clear through the warm season."
+      "text": "Two visits a month — the rhythm that keeps water clear through the warm season."
     },
     {
       "name": "Weekly",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Debris hauling",
-      "price": "from $85/load + disposal"
+      "price": "$85/load"
     }
   ],
   "serviceArea": [
@@ -289,7 +289,7 @@
     "Pool-to-pond conversion",
     "Pond repair",
     "Leak diagnosis",
-    "Pond cleaning / cleanout",
+    "Pond cleanout",
     "Maintenance plan",
     "Aquatic plants / fish",
     "Something else"
