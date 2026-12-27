@@ -79,7 +79,7 @@ export async function onRequestPost({ request, env }) {
 
   const to = env.ESTIMATE_TO_EMAIL || "afishole@gmail.com";
   const subject = service.toLowerCase().includes("diagnostic")
-    ? `Diagnostic visit request ($150) — ${service} (${name})`
+    ? `Diagnostic visit request — ${service} (${name})`
     : `Estimate request — ${service} (${name})`;
   const body = [
     `Name: ${name}`,

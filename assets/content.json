@@ -93,8 +93,8 @@
       "layout": "w6",
       "photo": "assets/g-clearwater.jpg",
       "alt": "Crystal-clear pond with lily pads, koi, and a small waterfall",
-      "text": "Scheduled pond care on a flat monthly plan — monthly, biweekly, or weekly visits that keep water clear and fish healthy.",
-      "price": "$150–$400/mo"
+      "text": "Scheduled pond care on a flat monthly plan — monthly, biweekly, or weekly in Las Cruces; El Paso maintenance is monthly only.",
+      "price": "$150–$400/mo · El Paso $450/mo"
     }
   ],
   "maintenance": [
@@ -118,6 +118,13 @@
       "per": "/mo",
       "featured": false,
       "text": "Four visits a month. $400 monthly total, flat — for large ponds, heavy fish loads, or anyone who wants it handled, period."
+    },
+    {
+      "name": "El Paso Monthly",
+      "price": "$450",
+      "per": "/mo",
+      "featured": false,
+      "text": "One scheduled visit a month in El Paso. $450 monthly total, flat — monthly plan only, drive built in."
     }
   ],
   "rates": [
@@ -144,6 +151,10 @@
     {
       "label": "Debris hauling",
       "price": "$85/load"
+    },
+    {
+      "label": "El Paso diagnostic visit",
+      "price": "$450 flat"
     }
   ],
   "serviceArea": [
@@ -289,10 +300,12 @@
     "Custom water feature",
     "Pool-to-pond conversion",
     "Pond repair",
-    "Diagnostic visit ($150)",
+    "Diagnostic visit — Las Cruces ($150)",
+    "Diagnostic visit — El Paso ($450)",
     "Leak diagnosis",
     "Pond cleanout",
-    "Maintenance plan",
+    "Maintenance plan (Las Cruces area)",
+    "Maintenance plan — El Paso ($450/mo, monthly only)",
     "Aquatic plants / fish",
     "Something else"
   ]
