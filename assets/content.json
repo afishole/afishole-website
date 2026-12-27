@@ -6,7 +6,7 @@
     "email": "afishole@gmail.com",
     "hours": "Daily 12–7",
     "basedIn": "Las Cruces, New Mexico",
-    "serving": "Southern NM & West Texas",
+    "serving": "Southern NM, El Paso & West Texas",
     "established": "2018",
     "slogan": "got fishues",
     "turnstileSiteKey": ""
@@ -20,12 +20,12 @@
     "introHeading": "A pond is not landscaping.",
     "introHeadingEm": "living architecture.",
     "introPara1": "Most yards in the desert are dry, still, and silent. Running water changes the sound of an evening and brings wildlife into the garden. Getting there takes more than stacking rock around a liner — it takes plumbing, filtration, and fish health, done right the first time.",
-    "introPara2": "Since 2018, Afishole Water Gardens LLC has designed, built, rebuilt, and cared for ponds and water features across Southern New Mexico and West Texas. One specialty, done properly: water that looks effortless because the engineering underneath is anything but.",
+    "introPara2": "Since 2018, Afishole Water Gardens has designed, built, rebuilt, and cared for ponds and water features across Southern New Mexico, El Paso, and West Texas. One specialty, done properly: water that looks effortless because the engineering underneath is anything but.",
     "servicesHeading": "Everything water.",
     "servicesHeadingEm": "Nothing else.",
     "workHeading": "Finished water,",
-    "workHeadingEm": "photographed as built.",
-    "pricingNote": "New maintenance clients start with a full cleanout first. Maintenance keeps a clean pond clean — so we reset the system once, properly, then keep it there on schedule."
+    "workHeadingEm": "exactly as built.",
+    "pricingNote": "New maintenance clients start with a full cleanout first. Maintenance keeps a clean pond clean — the system is reset once, properly, then kept there on schedule."
   },
   "marquee": [
     "Koi Ponds",
@@ -45,15 +45,15 @@
       "layout": "w7",
       "photo": "assets/svc-koi.jpg",
       "alt": "Koi swimming among lily pads in a finished garden pond",
-      "text": "Purpose-built homes for koi — depth, filtration and circulation engineered for fish health first, then finished as the centerpiece of the yard.",
+      "text": "Purpose-built homes for koi — depth, filtration, and circulation engineered for fish health first, then finished clean enough to stare at.",
       "price": "Design consultation from $200"
     },
     {
-      "title": "Water Features",
+      "title": "Custom Water Features",
       "layout": "w5",
       "photo": "assets/svc-water.jpg",
       "alt": "Multi-tier stone stream and waterfall flowing into a pond",
-      "text": "Waterfalls, streams and pondless features that bring sound and movement to the desert — sized to your space, tuned by ear.",
+      "text": "Waterfalls, streams, and pondless features — one-of-one designs shaped around your architecture, your light, and your land. Sized to your space, tuned by ear.",
       "price": ""
     },
     {
@@ -61,15 +61,7 @@
       "layout": "w4",
       "photo": "assets/svc-fountain.jpg",
       "alt": "Glazed urn fountain set among natural stone",
-      "text": "Urn, stone and formal fountains, installed and plumbed to run clean and quiet — plus repair of fountains that have stopped performing.",
-      "price": ""
-    },
-    {
-      "title": "Custom Water Features",
-      "layout": "w4",
-      "photo": "assets/svc-custom.jpg",
-      "alt": "Custom curved pond with lush plantings against a warm adobe wall",
-      "text": "One-of-one designs shaped around your architecture, your light, and your land.",
+      "text": "Urn, stone, and formal fountains, installed and plumbed to run clean and quiet — plus repair of fountains that quit.",
       "price": ""
     },
     {
@@ -77,7 +69,15 @@
       "layout": "w4",
       "photo": "assets/svc-pool.jpg",
       "alt": "Large formal pond with stone waterfall in a spacious backyard",
-      "text": "An unused pool is a pond waiting to happen. We convert chlorine basins into living, planted ecosystems with waterfalls and fish.",
+      "text": "An unused pool is a pond waiting to happen. Chlorine basins become living, planted ecosystems with waterfalls and fish.",
+      "price": ""
+    },
+    {
+      "title": "Aquatic Plants & Fish",
+      "layout": "w4",
+      "photo": "assets/svc-plants.jpg",
+      "alt": "White water lily blooming among lily pads",
+      "text": "Water lilies, marginal plants, koi, and goldfish selected for Southern New Mexico ponds — the living half of the pond, supplied and placed where they'll actually thrive.",
       "price": ""
     },
     {
@@ -89,12 +89,12 @@
       "price": "Cleanouts from $350 · Repairs from $250"
     },
     {
-      "title": "Aquatic Plants & Fish",
+      "title": "Maintenance Plans",
       "layout": "w6",
-      "photo": "assets/svc-plants.jpg",
-      "alt": "White water lily blooming among lily pads",
-      "text": "Water lilies, marginal plants, koi and goldfish selected for desert ponds — the living half of a balanced ecosystem, supplied and placed with care.",
-      "price": ""
+      "photo": "assets/g-clearwater.jpg",
+      "alt": "Crystal-clear pond with lily pads, koi, and a small waterfall",
+      "text": "Scheduled pond care on a flat monthly plan — monthly, biweekly, or weekly visits that keep water clear and fish healthy.",
+      "price": "$150–$400/mo"
     }
   ],
   "maintenance": [
@@ -103,26 +103,26 @@
       "price": "$150",
       "per": "/mo",
       "featured": false,
-      "text": "One scheduled visit a month. Water and filter checks, plant tidy, fish observed for signs of trouble."
+      "text": "One scheduled visit a month. $150 monthly total, flat."
     },
     {
       "name": "Biweekly",
       "price": "$250",
       "per": "/mo",
       "featured": true,
-      "text": "Two visits a month — the rhythm that keeps water clear through the warm season."
+      "text": "Two visits a month. $250 monthly total, flat — the rhythm that keeps water clear through the warm season."
     },
     {
       "name": "Weekly",
       "price": "$400",
       "per": "/mo",
       "featured": false,
-      "text": "Four visits a month for large ponds, heavy fish loads, or anyone who wants it handled, period."
+      "text": "Four visits a month. $400 monthly total, flat — for large ponds, heavy fish loads, or anyone who wants it handled, period."
     }
   ],
   "rates": [
     {
-      "label": "Diagnostic visit",
+      "label": "On-site diagnostic visit",
       "price": "$150"
     },
     {
@@ -150,6 +150,7 @@
     "Las Cruces",
     "Mesilla",
     "Doña Ana County",
+    "El Paso",
     "Southern New Mexico",
     "West Texas"
   ],
@@ -288,6 +289,7 @@
     "Custom water feature",
     "Pool-to-pond conversion",
     "Pond repair",
+    "Diagnostic visit ($150)",
     "Leak diagnosis",
     "Pond cleanout",
     "Maintenance plan",

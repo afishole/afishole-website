@@ -78,7 +78,9 @@ export async function onRequestPost({ request, env }) {
   }
 
   const to = env.ESTIMATE_TO_EMAIL || "afishole@gmail.com";
-  const subject = `Estimate request — ${service} (${name})`;
+  const subject = service.toLowerCase().includes("diagnostic")
+    ? `Diagnostic visit request ($150) — ${service} (${name})`
+    : `Estimate request — ${service} (${name})`;
   const body = [
     `Name: ${name}`,
     phone ? `Phone: ${phone}` : null,
@@ -120,13 +122,13 @@ export async function onRequestPost({ request, env }) {
       await send({
         from: env.ESTIMATE_FROM_EMAIL,
         to: [email],
-        subject: "We got your estimate request — Afishole Water Gardens LLC",
+        subject: "Your request is in — Afishole Water Gardens LLC",
         text:
           `Hi ${name.split(" ")[0]},\n\n` +
-          "Thanks for reaching out. Your estimate request is in, and " +
-          "we will reply soon. Need us faster? Call or text " +
+          "Thanks for reaching out. Your request is in, and a " +
+          "reply will follow. Need a faster answer? Call or text " +
           "(575) 800-9911, daily 12–7.\n\n" +
-          `What you sent us:\n${body}\n\n` +
+          `What you sent:\n${body}\n\n` +
           "Afishole Water Gardens LLC · Las Cruces, NM · got fishues",
       }).catch(() => {});
     }
