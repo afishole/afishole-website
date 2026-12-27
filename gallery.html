@@ -39,7 +39,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:var(--sans);background:var(--charcoal);color:var(--ink);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{display:block;max-width:100%}
+img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--aqua);color:#0d1f1d}
 :focus-visible{outline:2px solid var(--aqua-dk);outline-offset:3px}
@@ -220,7 +220,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .gallery{background:var(--charcoal);color:var(--ivory);padding:clamp(80px,11vw,150px) 0}
 .gal{columns:3;column-gap:16px}
 .gal figure{break-inside:avoid;margin-bottom:16px;border-radius:4px;overflow:hidden;position:relative;cursor:zoom-in;background:var(--charcoal2)}
-.gal img,.gal video{width:100%;transition:transform 1s cubic-bezier(.16,.84,.24,1)}
+.gal img,.gal video{width:100%;height:auto;transition:transform 1s cubic-bezier(.16,.84,.24,1)}
 .gal figure:hover img{transform:scale(1.05)}
 .gal figcaption{position:absolute;inset:auto 0 0 0;padding:44px 20px 16px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;background:linear-gradient(transparent,rgba(12,16,17,.82));opacity:0;transform:translateY(8px);transition:.45s;pointer-events:none}
 .gal figure:hover figcaption,.gal figure:focus-visible figcaption{opacity:1;transform:none}
@@ -228,7 +228,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .gal .vid-tag{position:absolute;top:14px;left:14px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;background:rgba(12,16,17,.72);padding:7px 12px;border-radius:999px;color:#fff}
 .lightbox{position:fixed;inset:0;z-index:200;background:rgba(10,13,14,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:70px 20px 90px}
 .lightbox.open{display:flex}
-.lightbox img{max-width:min(1100px,94vw);max-height:76vh;object-fit:contain;border-radius:4px;box-shadow:0 40px 100px rgba(0,0,0,.6)}
+.lightbox img{width:auto;height:auto;max-width:min(1100px,94vw);max-height:76vh;object-fit:contain;border-radius:4px;box-shadow:0 40px 100px rgba(0,0,0,.6)}
 .lb-cap{color:var(--stone-lt);margin-top:18px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;text-align:center}
 .lb-btn{position:absolute;background:rgba(244,239,229,.08);border:1px solid rgba(244,239,229,.25);color:var(--ivory);width:52px;height:52px;border-radius:50%;font-size:20px;cursor:pointer;display:grid;place-items:center;transition:.3s}
 .lb-btn:hover{background:var(--aqua);color:#0d1f1d;border-color:var(--aqua)}
@@ -414,8 +414,8 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
   <div class="ba-grid ba-grid-2" style="margin-bottom:clamp(48px,7vw,80px)">
     <div class="rv d1">
       <div class="ba">
-        <img src="assets/elprado-before.jpg" alt="Before: stock-tank pond with green still water, exposed liner, loose flex hose and a disconnected filter box" loading="lazy" srcset="assets/elprado-before-480.webp 480w, assets/elprado-before-800.webp 800w, assets/elprado-before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
-        <img class="ba-after" src="assets/elprado-after.jpg" alt="After: the same pond rebuilt, waterfall running over flagstone tiers into clear water, rock and gravel restacked" loading="lazy" srcset="assets/elprado-after-480.webp 480w, assets/elprado-after-800.webp 800w, assets/elprado-after.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
+        <img src="assets/elprado-before.jpg" width="1400" height="1050" alt="Before: stock-tank pond with green still water, exposed liner, loose flex hose and a disconnected filter box" loading="lazy" srcset="assets/elprado-before-480.webp 480w, assets/elprado-before-800.webp 800w, assets/elprado-before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
+        <img class="ba-after" src="assets/elprado-after.jpg" width="1400" height="1050" alt="After: the same pond rebuilt, waterfall running over flagstone tiers into clear water, rock and gravel restacked" loading="lazy" srcset="assets/elprado-after-480.webp 480w, assets/elprado-after-800.webp 800w, assets/elprado-after.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
