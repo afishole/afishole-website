@@ -189,15 +189,14 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 @media(max-width:1020px){.ba-grid-2 .ba-copy{order:-1}}
 .ba-copy h2{margin:18px 0 22px}
 .ba-copy p{color:var(--mut);margin-bottom:16px}
-.ba{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:pan-y;user-select:none;background:#222}
+.ba{position:relative;cursor:ew-resize;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:pan-y;user-select:none;background:#222}
 .ba img,.ba video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .ba .ba-after{clip-path:inset(0 0 0 var(--split,50%))}
 .ba .ba-line{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:var(--ivory);transform:translateX(-1px);box-shadow:0 0 20px rgba(0,0,0,.5);z-index:3}
-.ba .ba-knob{position:absolute;top:50%;left:var(--split,50%);transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--ivory);color:var(--charcoal);display:grid;place-items:center;font-size:17px;font-weight:800;z-index:4;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.ba .tag{position:absolute;top:18px;z-index:4;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:#fff;background:rgba(14,18,19,.72);padding:8px 14px;border-radius:999px}
+.ba .ba-knob{position:absolute;top:50%;left:var(--split,50%);pointer-events:none;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--ivory);color:var(--charcoal);display:grid;place-items:center;font-size:17px;font-weight:800;z-index:4;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.ba .tag{position:absolute;top:18px;z-index:4;pointer-events:none;transition:opacity .25s;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:#fff;background:rgba(14,18,19,.72);padding:8px 14px;border-radius:999px}
 .ba .tag.b{left:18px}.ba .tag.a{right:18px}
-.ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
-.ba:focus-within{outline:2px solid var(--aqua-dk);outline-offset:4px}
+.ba:focus-visible{outline:2px solid var(--aqua-dk);outline-offset:4px}
 .ba-cap{font-size:13.5px;color:var(--stone);margin-top:14px;display:flex;gap:10px;align-items:center}
 .ba-cap::before{content:"";width:26px;height:1px;background:var(--stone);flex:none}
 .about{background:var(--ivory2);padding:clamp(80px,11vw,150px) 0;overflow:hidden}
@@ -372,7 +371,6 @@ footer li a:hover{color:#fff}
   .intro-img .ba-progress{display:none}
   .marquee-track{animation:none;flex-wrap:wrap;width:auto}
 }
-.ba video[data-sync]{width:200%;max-width:none;object-fit:fill}.ba video[data-sync="left"]{left:0;right:auto}.ba video[data-sync="right"]{left:-100%;right:auto}
 </style>
 <noscript><style>.rv,.rv-img{opacity:1!important;transform:none!important;clip-path:none!important}.rv-img img{transform:none!important}.hero h1 .line>span{transform:none}.hero-sub,.hero-ctas{opacity:1}</style></noscript>
 </head>
@@ -480,13 +478,12 @@ footer li a:hover{color:#fff}
       <p class="rv d2">The original artist had passed away, and I knew how much this meant to his family. But roots in the liner were losing 1,000 gallons a day. I tore everything out, reshaped the dirt underneath, and rebuilt it so his original dream stayed.</p>
     </div>
     <div class="rv d1">
-      <div class="ba">
-        <video data-video-src="assets/stream-sync.mp4" data-sync="left" poster="assets/stream-before-poster2.webp" preload="none" muted loop playsinline aria-label="Before: long pond stream losing roughly 1,000 gallons a day to mulberry roots in unsealed liners"></video>
-        <video class="ba-after" data-video-src="assets/stream-sync.mp4" data-sync="right" poster="assets/stream-after-poster2.webp" preload="none" muted loop playsinline aria-label="After: the same stream rebuilt — liners sealed, flagstone reset in a natural direction, water falling tier to tier into the koi pond"></video>
+      <div class="ba" tabindex="0" role="slider" aria-label="Reveal before and after video of the rebuilt stream" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <video data-video-src="assets/stream-before2.mp4" poster="assets/stream-before-poster3.webp" preload="none" muted loop playsinline aria-label="Before: long pond stream losing roughly 1,000 gallons a day to mulberry roots in unsealed liners"></video>
+        <video class="ba-after" data-video-src="assets/stream-after2.mp4" poster="assets/stream-after-poster3.webp" preload="none" muted loop playsinline aria-label="After: the same stream rebuilt — liners sealed, flagstone reset in a natural direction, water falling tier to tier into the koi pond"></video>
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
-        <input type="range" min="0" max="100" value="50" aria-label="Reveal before and after photos of the rebuilt stream">
       </div>
     </div>
   </div>
@@ -499,13 +496,12 @@ footer li a:hover{color:#fff}
       <p class="rv d2">What failed gets diagnosed honestly, then scoped in writing — no guesswork, no surprises.</p>
     </div>
     <div class="rv d1">
-      <div class="ba" id="ba">
+      <div class="ba" id="ba" tabindex="0" role="slider" aria-label="Reveal before and after photos of the dry basin rebuild" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
         <img src="assets/before.jpg" width="1600" height="1200" alt="Before: dry, empty stone pond basin filled with gravel" loading="lazy" srcset="assets/before-480.webp 480w, assets/before-800.webp 800w, assets/before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
         <img class="ba-after" src="assets/after.jpg" width="1600" height="1200" alt="After: the same basin rebuilt as a finished pond with a tiered stone waterfall" loading="lazy" srcset="assets/after-480.webp 480w, assets/after-800.webp 800w, assets/after.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
-        <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Reveal before and after photos">
       </div>
     </div>
   </div>
@@ -518,13 +514,12 @@ footer li a:hover{color:#fff}
       <a class="btn btn-dark rv d3" href="#contact" data-service="Pond repair">Start Your Rebuild <span class="arr">→</span></a>
     </div>
     <div class="rv d1">
-      <div class="ba">
+      <div class="ba" tabindex="0" role="slider" aria-label="Reveal before and after photos of the rebuilt green pond" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
         <img src="assets/green-before.jpg" width="1400" height="788" alt="Before: rock-buried waterfall and filter box beside green, still water" loading="lazy" srcset="assets/green-before-480.webp 480w, assets/green-before-800.webp 800w, assets/green-before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
         <video class="ba-after" data-video-src="assets/green-after.mp4" poster="assets/green-after-poster2.webp" preload="none" muted loop playsinline aria-label="After: rebuilt waterfall pouring from the kiva down stone tiers into clear water"></video>
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
-        <input type="range" min="0" max="100" value="50" aria-label="Reveal before and after photos of the rebuilt green pond">
       </div>
     </div>
   </div>
@@ -1048,32 +1043,79 @@ if(canvas && !reduced){
   }, 3400);
 }
 
-/* ---- before / after sliders ---- */
+/* ---- before / after sliders (rebuilt Dec 29, 2026) ----
+   No range input: the old invisible full-area range jumped to wherever
+   a thumb landed while scrolling, so the handle ended up jammed at
+   random positions. This version only moves the handle on a deliberate
+   horizontal drag (touch-action:pan-y lets vertical scrolls pass
+   through untouched), starts dead center, fades each label out when
+   its side gets too narrow to hold it, and never touches playback
+   while dragging. Paired clips start together and stay in sync. */
 document.querySelectorAll(".ba").forEach(function(ba){
-  var baRange = ba.querySelector('input[type="range"]');
-  if(!baRange) return;
-  function setSplit(v){ ba.style.setProperty("--split", v + "%"); }
-  baRange.addEventListener("input", function(){ setSplit(baRange.value); });
+  var tagB = ba.querySelector(".tag.b"), tagA = ba.querySelector(".tag.a");
+  var split = 50;
+  function setSplit(v){
+    split = Math.max(3, Math.min(97, v));
+    ba.style.setProperty("--split", split + "%");
+    ba.setAttribute("aria-valuenow", Math.round(split));
+    if(tagB) tagB.style.opacity = split < 16 ? "0" : "1";
+    if(tagA) tagA.style.opacity = split > 84 ? "0" : "1";
+  }
   setSplit(50);
-  /* Slider videos play as one unit, observed on the container — never on
-     the clipped after-video, whose visible area shrinks as the handle
-     moves and would trip a per-video observer into pausing it. Dragging
-     the handle touches nothing but the clip, so playback never stops.
-     Paired clips start together and are drift-corrected to stay in sync. */
+  var drag = null;
+  function posPct(e){
+    var r = ba.getBoundingClientRect();
+    return (e.clientX - r.left) / r.width * 100;
+  }
+  ba.addEventListener("pointerdown", function(e){
+    drag = {id:e.pointerId, x:e.clientX, y:e.clientY, active:false};
+  });
+  ba.addEventListener("pointermove", function(e){
+    if(!drag || e.pointerId !== drag.id) return;
+    if(!drag.active){
+      var dx = Math.abs(e.clientX - drag.x), dy = Math.abs(e.clientY - drag.y);
+      if(dx < 8) return;
+      if(dy > dx){ drag = null; return; } /* vertical intent: it's a scroll */
+      drag.active = true;
+      try{ ba.setPointerCapture(e.pointerId); }catch(err){}
+    }
+    setSplit(posPct(e));
+  });
+  function endDrag(e){
+    if(drag && e.pointerId === drag.id) drag = null;
+  }
+  ba.addEventListener("pointerup", endDrag);
+  ba.addEventListener("pointercancel", endDrag);
+  ba.addEventListener("keydown", function(e){
+    var step = e.shiftKey ? 10 : 2, handled = true;
+    if(e.key === "ArrowLeft") setSplit(split - step);
+    else if(e.key === "ArrowRight") setSplit(split + step);
+    else if(e.key === "Home") setSplit(3);
+    else if(e.key === "End") setSplit(97);
+    else handled = false;
+    if(handled) e.preventDefault();
+  });
+  /* Videos: load when near, play when any part is on screen, pause only
+     when fully off-screen. Dragging never pauses or seeks anything. */
   var baVideos = ba.querySelectorAll("video[data-video-src]");
   if(baVideos.length && !reduced && !slowNet && "IntersectionObserver" in window){
-    var syncTimer = null, started = false;
+    var started = false, syncTimer = null;
+    function loadAll(){
+      baVideos.forEach(function(v){
+        if(!v.src){ v.src = v.getAttribute("data-video-src"); v.load(); }
+      });
+    }
     function alignPair(){
       if(baVideos.length < 2) return;
       var a = baVideos[0], b = baVideos[1];
-      if(a.readyState < 2 || b.readyState < 2) return;
-      if(Math.abs(a.currentTime - b.currentTime) > 0.12)
-        b.currentTime = a.currentTime;
+      if(a.readyState < 2 || b.readyState < 2 || a.paused || b.paused) return;
+      var diff = a.currentTime - b.currentTime;
+      if(Math.abs(diff) > 0.3){ b.currentTime = a.currentTime; b.playbackRate = 1; }
+      else if(Math.abs(diff) > 0.05) b.playbackRate = diff > 0 ? 1.06 : 0.94;
+      else b.playbackRate = 1;
     }
     function playAll(){
-      baVideos.forEach(function(v){
-        if(!v.src) v.src = v.getAttribute("data-video-src");
-      });
+      loadAll();
       var ready = Array.prototype.map.call(baVideos, function(v){
         return v.readyState >= 3 ? Promise.resolve()
           : new Promise(function(res){
@@ -1084,23 +1126,25 @@ document.querySelectorAll(".ba").forEach(function(ba){
         if(!started){
           started = true;
           baVideos.forEach(function(v){ v.currentTime = 0; });
-        } else alignPair();
+        }
         baVideos.forEach(function(v){
           var p = v.play(); if(p) p.catch(function(){});
         });
-        if(!syncTimer) syncTimer = setInterval(alignPair, 1000);
+        if(!syncTimer) syncTimer = setInterval(alignPair, 500);
       });
     }
     function pauseAll(){
       baVideos.forEach(function(v){ if(v.src) v.pause(); });
       if(syncTimer){ clearInterval(syncTimer); syncTimer = null; }
     }
-    var baIO = new IntersectionObserver(function(entries){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting) loadAll(); });
+    }, {rootMargin:"400px 0px"}).observe(ba);
+    new IntersectionObserver(function(entries){
       entries.forEach(function(e){
         if(e.isIntersecting) playAll(); else pauseAll();
       });
-    }, {threshold:0.35});
-    baIO.observe(ba);
+    }, {threshold:0}).observe(ba);
   }
 });
 

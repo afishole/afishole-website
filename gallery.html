@@ -187,15 +187,14 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 @media(max-width:1020px){.ba-grid-2 .ba-copy{order:-1}}
 .ba-copy h2{margin:18px 0 22px}
 .ba-copy p{color:var(--mut);margin-bottom:16px}
-.ba{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:pan-y;user-select:none;background:#222}
+.ba{position:relative;cursor:ew-resize;border-radius:4px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 50px 90px -35px rgba(30,40,34,.5);touch-action:pan-y;user-select:none;background:#222}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .ba .ba-after{clip-path:inset(0 0 0 var(--split,50%))}
 .ba .ba-line{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:var(--ivory);transform:translateX(-1px);box-shadow:0 0 20px rgba(0,0,0,.5);z-index:3}
-.ba .ba-knob{position:absolute;top:50%;left:var(--split,50%);transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--ivory);color:var(--charcoal);display:grid;place-items:center;font-size:17px;font-weight:800;z-index:4;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.ba .tag{position:absolute;top:18px;z-index:4;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:#fff;background:rgba(14,18,19,.72);padding:8px 14px;border-radius:999px}
+.ba .ba-knob{position:absolute;top:50%;left:var(--split,50%);pointer-events:none;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--ivory);color:var(--charcoal);display:grid;place-items:center;font-size:17px;font-weight:800;z-index:4;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.ba .tag{position:absolute;top:18px;z-index:4;pointer-events:none;transition:opacity .25s;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:#fff;background:rgba(14,18,19,.72);padding:8px 14px;border-radius:999px}
 .ba .tag.b{left:18px}.ba .tag.a{right:18px}
-.ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
-.ba:focus-within{outline:2px solid var(--aqua-dk);outline-offset:4px}
+.ba:focus-visible{outline:2px solid var(--aqua-dk);outline-offset:4px}
 .ba-cap{font-size:13.5px;color:var(--stone);margin-top:14px;display:flex;gap:10px;align-items:center}
 .ba-cap::before{content:"";width:26px;height:1px;background:var(--stone);flex:none}
 .about{background:var(--ivory2);padding:clamp(80px,11vw,150px) 0;overflow:hidden}
@@ -413,13 +412,12 @@ nav{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 0}
     </div>
   <div class="ba-grid ba-grid-2" style="margin-bottom:clamp(48px,7vw,80px)">
     <div class="rv d1">
-      <div class="ba">
+      <div class="ba" tabindex="0" role="slider" aria-label="Reveal before and after photos of the rebuilt stock-tank pond" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
         <img src="assets/elprado-before.jpg" width="1400" height="1050" alt="Before: stock-tank pond with green still water, exposed liner, loose flex hose and a disconnected filter box" loading="lazy" srcset="assets/elprado-before-480.webp 480w, assets/elprado-before-800.webp 800w, assets/elprado-before.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
         <img class="ba-after" src="assets/elprado-after.jpg" width="1400" height="1050" alt="After: the same pond rebuilt, waterfall running over flagstone tiers into clear water, rock and gravel restacked" loading="lazy" srcset="assets/elprado-after-480.webp 480w, assets/elprado-after-800.webp 800w, assets/elprado-after.webp 1400w" sizes="(max-width:1020px) 100vw, 55vw" decoding="async" onerror="window.__imgFallback&&window.__imgFallback(this)">
         <span class="tag b">Before</span><span class="tag a">After</span>
         <div class="ba-line"></div>
         <div class="ba-knob" aria-hidden="true">‹›</div>
-        <input type="range" min="0" max="100" value="50" aria-label="Reveal before and after photos of the rebuilt stock-tank pond">
       </div>
     </div>
     <div class="ba-copy">
@@ -590,7 +588,46 @@ document.addEventListener("keydown",function(e){
   if(e.key==="ArrowLeft")step(-1);
   if(e.key==="ArrowRight")step(1);
 });
-document.querySelectorAll(".ba").forEach(function(ba){var r=ba.querySelector('input[type="range"]');if(!r)return;function set(v){ba.style.setProperty("--split",v+"%")}r.addEventListener("input",function(){set(r.value)});set(r.value);});
+/* before/after slider, rebuilt Dec 29 2026: no range input (it jumped
+   to wherever a thumb landed while scrolling); deliberate horizontal
+   drag only, starts centered, labels fade at the extremes. */
+document.querySelectorAll(".ba").forEach(function(ba){
+  var tagB=ba.querySelector(".tag.b"),tagA=ba.querySelector(".tag.a"),split=50;
+  function setSplit(v){
+    split=Math.max(3,Math.min(97,v));
+    ba.style.setProperty("--split",split+"%");
+    ba.setAttribute("aria-valuenow",Math.round(split));
+    if(tagB)tagB.style.opacity=split<16?"0":"1";
+    if(tagA)tagA.style.opacity=split>84?"0":"1";
+  }
+  setSplit(50);
+  var drag=null;
+  function posPct(e){var r=ba.getBoundingClientRect();return (e.clientX-r.left)/r.width*100;}
+  ba.addEventListener("pointerdown",function(e){drag={id:e.pointerId,x:e.clientX,y:e.clientY,active:false};});
+  ba.addEventListener("pointermove",function(e){
+    if(!drag||e.pointerId!==drag.id)return;
+    if(!drag.active){
+      var dx=Math.abs(e.clientX-drag.x),dy=Math.abs(e.clientY-drag.y);
+      if(dx<8)return;
+      if(dy>dx){drag=null;return;}
+      drag.active=true;
+      try{ba.setPointerCapture(e.pointerId);}catch(err){}
+    }
+    setSplit(posPct(e));
+  });
+  function endDrag(e){if(drag&&e.pointerId===drag.id)drag=null;}
+  ba.addEventListener("pointerup",endDrag);
+  ba.addEventListener("pointercancel",endDrag);
+  ba.addEventListener("keydown",function(e){
+    var step=e.shiftKey?10:2,handled=true;
+    if(e.key==="ArrowLeft")setSplit(split-step);
+    else if(e.key==="ArrowRight")setSplit(split+step);
+    else if(e.key==="Home")setSplit(3);
+    else if(e.key==="End")setSplit(97);
+    else handled=false;
+    if(handled)e.preventDefault();
+  });
+});
 </script>
 </body>
 </html>
