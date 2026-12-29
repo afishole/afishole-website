@@ -267,6 +267,7 @@ nav.solid{background:rgba(18,22,24,.92);backdrop-filter:blur(14px);padding:12px 
 .tier .t-from+.t-price{margin-top:2px}
 .tier p{font-size:14.5px;color:var(--mut);margin-top:10px}
 .tier.featured p{color:#c9cfc4}
+.tier .t-badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--aqua);color:var(--charcoal);border-radius:999px;padding:4px 10px;margin-bottom:10px}
 .rates{background:var(--charcoal);color:var(--ivory);border-radius:6px;padding:36px 34px}
 .rates h3{font-family:var(--serif);font-size:30px;font-weight:600;margin-bottom:8px}
 .rates ul{list-style:none;margin-top:14px}
@@ -594,7 +595,7 @@ footer li a:hover{color:#fff}
     <div class="price-grid">
       <div>
         <p class="tiers-intro rv">Monthly, biweekly, and weekly plans are Las Cruces-area rates. El Paso maintenance is monthly only, drive built in. Every plan covers scheduled visits: water and filter checks, plant pruning and care, and fish observed for signs of trouble.</p>
-        <div class="tiers" id="tiers"><div class="tier rv d1"><div class="t-name">Monthly</div><div class="t-from">starts at</div><div class="t-price">$150<small>/mo</small></div><p>One scheduled visit a month.</p></div><div class="tier featured rv d2"><div class="t-name">Biweekly</div><div class="t-from">starts at</div><div class="t-price">$250<small>/mo</small></div><p>Two visits a month — the rhythm that keeps water clear through the warm season.</p></div><div class="tier rv d3"><div class="t-name">Weekly</div><div class="t-from">starts at</div><div class="t-price">$400<small>/mo</small></div><p>Four visits a month — for large ponds, heavy fish loads, or anyone who wants it handled, period.</p></div><div class="tier rv d4"><div class="t-name">El Paso Monthly</div><div class="t-from">starts at</div><div class="t-price">$450<small>/mo</small></div><p>One scheduled visit a month in El Paso — monthly plan only, drive built in.</p></div></div>
+        <div class="tiers" id="tiers"><div class="tier featured rv d1"><div class="t-badge">Most popular</div><div class="t-name">Monthly</div><div class="t-from">starts at</div><div class="t-price">$150<small>/mo</small></div><p>One scheduled visit a month.</p></div><div class="tier rv d2"><div class="t-name">Biweekly</div><div class="t-from">starts at</div><div class="t-price">$250<small>/mo</small></div><p>Two visits a month — the rhythm that keeps water clear through the warm season.</p></div><div class="tier rv d3"><div class="t-name">Weekly</div><div class="t-from">starts at</div><div class="t-price">$400<small>/mo</small></div><p>Four visits a month — for large ponds, heavy fish loads, or anyone who wants it handled, period.</p></div><div class="tier rv d4"><div class="t-name">El Paso Monthly</div><div class="t-from">starts at</div><div class="t-price">$450<small>/mo</small></div><p>One scheduled visit a month in El Paso — monthly plan only, drive built in.</p></div></div>
         <div class="price-note rv"><span class="ic">Note</span><p id="t-pricingNote"><strong>New maintenance clients start with a full cleanout first.</strong> Maintenance keeps a clean pond clean — the system is reset once, properly, then kept there on schedule.</p></div>
       </div>
       <aside class="rates rv d1" aria-label="Service rates">
@@ -811,7 +812,7 @@ if((C.services||[]).length) $("svcGrid").innerHTML = C.services.map(function(s,i
 }).join("");
 
 if((C.maintenance||[]).length) $("tiers").innerHTML = C.maintenance.map(function(t,i){
-  return '<div class="tier'+(t.featured?" featured":"")+' rv d'+(i+1)+'"><div class="t-name">'+esc(t.name)+'</div>'
+  return '<div class="tier'+(t.featured?" featured":"")+' rv d'+(i+1)+'">'+(t.featured?'<div class="t-badge">Most popular</div>':'')+'<div class="t-name">'+esc(t.name)+'</div>'
      + '<div class="t-from">starts at</div><div class="t-price">'+esc(t.price)+'<small>'+esc(t.per)+'</small></div><p>'+esc(t.text)+'</p></div>';
 }).join("");
 

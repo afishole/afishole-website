@@ -102,14 +102,14 @@
       "name": "Monthly",
       "price": "$150",
       "per": "/mo",
-      "featured": false,
+      "featured": true,
       "text": "One scheduled visit a month."
     },
     {
       "name": "Biweekly",
       "price": "$250",
       "per": "/mo",
-      "featured": true,
+      "featured": false,
       "text": "Two visits a month — the rhythm that keeps water clear through the warm season."
     },
     {
