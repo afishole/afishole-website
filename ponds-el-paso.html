@@ -395,6 +395,13 @@ footer li a:hover{color:#fff}
 .faq summary::-webkit-details-marker{display:none}
 .faq p{margin-top:12px}
 @media(max-width:900px){.city-grid{grid-template-columns:1fr}}
+/* ---- sitewide droplet ripple on tap (Dec 29, 2026) ---- */
+.drop-ripple{position:fixed;z-index:9999;pointer-events:none;width:22px;height:10px;margin:-5px 0 0 -11px;border:1.5px solid rgba(94,178,166,.85);border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.28),inset 0 0 6px rgba(168,213,205,.35);opacity:0;transform:scale(.25);animation:dropRipple .85s cubic-bezier(.16,.84,.44,1) forwards}
+.drop-ripple::before,.drop-ripple::after{content:"";position:absolute;border:1.5px solid rgba(94,178,166,.55);border-radius:50%;pointer-events:none}
+.drop-ripple::before{inset:-6px -12px}
+.drop-ripple::after{inset:-12px -24px;border-color:rgba(94,178,166,.32)}
+@keyframes dropRipple{0%{opacity:.9;transform:scale(.25)}70%{opacity:.45}100%{opacity:0;transform:scale(7.5)}}
+@media(prefers-reduced-motion:reduce){.drop-ripple{display:none}}
 </style>
 </head>
 <body>
@@ -538,6 +545,48 @@ document.getElementById("year").textContent=new Date().getFullYear();
 var burger=document.getElementById("burger"),menu=document.getElementById("mobileMenu");
 burger.addEventListener("click",function(){var open=menu.classList.toggle("open");menu.toggleAttribute("inert",!open);menu.setAttribute("aria-hidden",String(!open));burger.setAttribute("aria-expanded",open);burger.setAttribute("aria-label",open?"Close menu":"Open menu");document.body.style.overflow=open?"hidden":"";});
 menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open");menu.setAttribute("inert","");menu.setAttribute("aria-hidden","true");burger.setAttribute("aria-expanded","false");document.body.style.overflow="";});});
+</script>
+<script>
+/* ---- sitewide droplet ripple on tap (Dec 29, 2026) ---- */
+(function(){
+  "use strict";
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var down=null, active=0;
+  function spawn(x,y){
+    if(active>=8) return;
+    active++;
+    var el=document.createElement("span");
+    el.className="drop-ripple";
+    el.setAttribute("aria-hidden","true");
+    el.style.left=x+"px";
+    el.style.top=y+"px";
+    document.body.appendChild(el);
+    var done=false;
+    function cleanup(){
+      if(done) return;
+      done=true;
+      active--;
+      if(el.parentNode) el.parentNode.removeChild(el);
+    }
+    el.addEventListener("animationend",cleanup);
+    setTimeout(cleanup,950);
+  }
+  document.addEventListener("pointerdown",function(e){
+    if(!e.isPrimary || (e.pointerType==="mouse" && e.button!==0)){ down=null; return; }
+    down={id:e.pointerId,x:e.clientX,y:e.clientY,t:Date.now()};
+  },{passive:true});
+  document.addEventListener("pointerup",function(e){
+    if(!down || e.pointerId!==down.id) return;
+    var dx=e.clientX-down.x, dy=e.clientY-down.y;
+    var tap=(Date.now()-down.t<600) && (dx*dx+dy*dy<100);
+    var x=down.x, y=down.y;
+    down=null;
+    if(tap) spawn(x,y);
+  },{passive:true});
+  document.addEventListener("pointercancel",function(e){
+    if(down && e.pointerId===down.id) down=null;
+  },{passive:true});
+})();
 </script>
 </body>
 </html>
