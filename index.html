@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -32,9 +32,9 @@
 </script>
 <style>
 :root{
-  --charcoal:#14181a; --charcoal2:#1c2224; --stone:#8a8378; --stone-lt:#d8d2c6;
-  --ivory:#f4efe5; --ivory2:#ece4d4; --moss:#46584c; --moss-dk:#2e3d34;
-  --aqua:#5fa8a0; --aqua-dk:#3d7f78; --ink:#22271f; --mut:#5c6259;
+  --charcoal:#14181a; --charcoal2:#1c2224; --stone:#9aa294; --stone-lt:#3a423f;
+  --ivory:#f4efe5; --ivory2:#1c2320; --moss:#5fa8a0; --moss-dk:#2e3d34;
+  --aqua:#5fa8a0; --aqua-dk:#79bcb3; --ink:#f4efe5; --mut:#b9beb4;
   --serif:"Cormorant Garamond",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
   --pad:clamp(20px,5vw,72px); --max:1360px;
 }
@@ -379,6 +379,42 @@ footer li a:hover{color:#fff}
    linear expansion, elliptical pond rings. Canvas, not CSS scaling,
    so line weight stays 1px instead of ballooning with the ring. */
 #tap-ripples{position:fixed;inset:0;z-index:9999;pointer-events:none}
+
+/* ---- dark theme: hero look sitewide (Karra, Dec 29, 2026) ----
+   "copy the original looks of that section into the whole website":
+   dark gray background, white words with the drop shadow. */
+body{color:var(--ivory)}
+section{border-top:1px solid rgba(244,239,229,.07)}
+.hero,section:first-of-type{border-top:0}
+.intro,.transform,.pricing,.contact,.city-sec{background:#1a1f21;color:var(--ivory)}
+.about{background:var(--ivory2);color:var(--ivory)}
+h2,h3,.tier .t-price,.rates h3,.contact-card .phone{text-shadow:0 2px 4px rgba(0,0,0,.55),0 4px 18px rgba(0,0,0,.45)}
+p,.lede,.tier p,.path p,li,.faq summary,.ba-cap,.tiers-intro{text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.eyebrow{color:var(--aqua)}
+.intro-facts .n{color:#a8d5cd}
+.magazine{color:#e8e2d4}
+.meet,.path,.tier{background:#21282a}
+.meet-copy .sign{color:#a8d5cd}
+.principles,.principle{border-color:#3a423f}
+.path .fee,.tier .t-name,.city-list b{color:#a8d5cd}
+.tier{box-shadow:none}
+.tier:hover{box-shadow:0 30px 50px -28px rgba(0,0,0,.7)}
+.tier.featured{border:1px solid var(--aqua);box-shadow:0 0 0 1px rgba(95,168,160,.35),0 24px 44px -24px rgba(0,0,0,.75)}
+.tier .t-from{opacity:.78}
+.rates{background:#21282a;border:1px solid rgba(244,239,229,.1)}
+.price-note{background:#21282a;color:#d9d4c7;border:1px solid rgba(244,239,229,.1)}
+label{color:#c9cfc4}
+input,select,textarea{background:#14181a;border-color:#3a423f;color:var(--ivory)}
+input::placeholder,textarea::placeholder{color:#9aa294;opacity:1}
+input:focus,select:focus,textarea:focus{border-color:var(--aqua)}
+.field.err input,.field.err select,.field.err textarea{border-color:#e08a76}
+.err-msg{color:#e8a08c}
+.btn-dark{background:var(--aqua);color:#0d1f1d}
+.btn-dark:hover{background:#79bcb3}
+.contact-card{border:1px solid rgba(244,239,229,.1)}
+.lb-cap{color:#d8d2c6}
+.foot-base{color:#9aa294}
+:focus-visible{outline-color:var(--aqua)}
 </style>
 <noscript><style>.rv,.rv-img{opacity:1!important;transform:none!important;clip-path:none!important}.rv-img img{transform:none!important}.hero h1 .line>span{transform:none}.hero-sub,.hero-ctas{opacity:1}</style></noscript>
 </head>
@@ -628,7 +664,7 @@ footer li a:hover{color:#fff}
     <div>
       <p class="eyebrow rv">Request an Estimate</p>
       <h2 class="rv d1">Describe<br>your <em>water.</em></h2>
-      <p class="lede rv d2">A new build, a leak you can't find, a pond that's gone green — describe it below. Prefer to talk? Call or text <a href="tel:+15758009911" style="font-weight:800;color:var(--moss-dk)">(575) 800-9911</a>, daily 12–7.</p>
+      <p class="lede rv d2">A new build, a leak you can't find, a pond that's gone green — describe it below. Prefer to talk? Call or text <a href="tel:+15758009911" style="font-weight:800;color:var(--aqua)">(575) 800-9911</a>, daily 12–7.</p>
       <div class="paths rv d2">
         <div class="path"><span class="fee">No fee to ask</span><h3>Project estimate request</h3><p>A new build, a rebuild, or planned work — describe it in the form below and get a written estimate path, not a sales call.</p></div>
         <div class="path"><span class="fee">$150 Las Cruces · $450 El Paso</span><h3>Diagnostic visit</h3><p>Leaks, failing equipment, or green water that needs hands-on diagnosis at the pond. El Paso visits carry the drive in the flat rate. Findings and repair scope in writing before any repair work.</p></div>
@@ -1377,7 +1413,7 @@ fetch("assets/content.json", {headers:{"Accept":"application/json"}})
         if(p.r-off<=0) return;
         ctx.beginPath();
         ctx.ellipse(p.x,p.y,p.r-off,(p.r-off)*0.42,0,0,Math.PI*2);
-        ctx.strokeStyle="rgba(120,195,182,"+(p.a*fade*(1-off/50)).toFixed(3)+")";
+        ctx.strokeStyle="rgba(205,235,228,"+(p.a*fade*(1-off/50)).toFixed(3)+")";
         ctx.lineWidth=1; ctx.stroke();
       });
     });
