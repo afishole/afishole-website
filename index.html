@@ -953,7 +953,9 @@ if(hv && !reduced && !slowNet){
   });
 }
 /* Gallery video loads and plays only while on screen. */
-var galVideos = document.querySelectorAll("video[data-video-src]");
+var galVideos = Array.prototype.filter.call(
+  document.querySelectorAll("video[data-video-src]"),
+  function(v){ return !v.closest(".ba"); });
 if(galVideos.length && !reduced && !slowNet && "IntersectionObserver" in window){
   var vio = new IntersectionObserver(function(entries){
     entries.forEach(function(e){
@@ -1055,22 +1057,51 @@ document.querySelectorAll(".ba").forEach(function(ba){
   function setSplit(v){ ba.style.setProperty("--split", v + "%"); }
   baRange.addEventListener("input", function(){ setSplit(baRange.value); });
   setSplit(50);
-  if(!reduced && "IntersectionObserver" in window){
+  /* Slider videos play as one unit, observed on the container — never on
+     the clipped after-video, whose visible area shrinks as the handle
+     moves and would trip a per-video observer into pausing it. Dragging
+     the handle touches nothing but the clip, so playback never stops.
+     Paired clips start together and are drift-corrected to stay in sync. */
+  var baVideos = ba.querySelectorAll("video[data-video-src]");
+  if(baVideos.length && !reduced && !slowNet && "IntersectionObserver" in window){
+    var syncTimer = null, started = false;
+    function alignPair(){
+      if(baVideos.length < 2) return;
+      var a = baVideos[0], b = baVideos[1];
+      if(a.readyState < 2 || b.readyState < 2) return;
+      if(Math.abs(a.currentTime - b.currentTime) > 0.12)
+        b.currentTime = a.currentTime;
+    }
+    function playAll(){
+      baVideos.forEach(function(v){
+        if(!v.src) v.src = v.getAttribute("data-video-src");
+      });
+      var ready = Array.prototype.map.call(baVideos, function(v){
+        return v.readyState >= 3 ? Promise.resolve()
+          : new Promise(function(res){
+              v.addEventListener("canplay", res, {once:true});
+            });
+      });
+      Promise.all(ready).then(function(){
+        if(!started){
+          started = true;
+          baVideos.forEach(function(v){ v.currentTime = 0; });
+        } else alignPair();
+        baVideos.forEach(function(v){
+          var p = v.play(); if(p) p.catch(function(){});
+        });
+        if(!syncTimer) syncTimer = setInterval(alignPair, 1000);
+      });
+    }
+    function pauseAll(){
+      baVideos.forEach(function(v){ if(v.src) v.pause(); });
+      if(syncTimer){ clearInterval(syncTimer); syncTimer = null; }
+    }
     var baIO = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
-        if(!e.isIntersecting) return;
-        baIO.disconnect();
-        var start = null;
-        function sweep(t){
-          if(!start) start = t;
-          var p = Math.min((t-start)/1600, 1);
-          var v = 50 + Math.sin(p*Math.PI*2) * 22 * (1-p);
-          baRange.value = v; setSplit(v);
-          if(p < 1) requestAnimationFrame(sweep); else { baRange.value = 50; setSplit(50); }
-        }
-        requestAnimationFrame(sweep);
+        if(e.isIntersecting) playAll(); else pauseAll();
       });
-    },{threshold:0.4});
+    }, {threshold:0.35});
     baIO.observe(ba);
   }
 });
